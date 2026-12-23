@@ -53,8 +53,15 @@ Para encontrar ids: `python build.py --search espn`.
 3. En `ss-iptv.com` → Playlist Editor → pega el código y la URL de tu lista.
 4. Reinicia la app.
 
-La URL es `https://TU-USUARIO.github.io/iptv-cl/premium.m3u`. Se actualiza sola cada
+La URL es `https://nowis97.github.io/iptv-cl/premium.m3u`. Se actualiza sola cada
 día a las 3 AM; la tele la relee cuando abres la app.
+
+| Lista | URL |
+|---|---|
+| Premium (curada) | `https://nowis97.github.io/iptv-cl/premium.m3u` |
+| Chile (todos) | `https://nowis97.github.io/iptv-cl/chile.m3u` |
+| Descubiertos | `https://nowis97.github.io/iptv-cl/descubiertos.m3u` |
+| Estado | `https://nowis97.github.io/iptv-cl/` |
 
 ## Regla de oro
 
