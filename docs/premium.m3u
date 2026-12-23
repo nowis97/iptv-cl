@@ -16,17 +16,13 @@ http://186.33.57.100:8000/play/a2o3/index.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Deportes",ESPN Premium
-http://45.184.109.11:80/auth/RI6isVNbPzaW-ji1S154OtyInATOcIsJ6fWWs4iJz4_D12qc-H30qdCSHy3KcJscAk-hgI71WBR4DDw5pRIFwVFHUg8uur1O9kd52ZwiW32dBfn7EVKqSpKSId1Jt_akJQEhkJMGhBQTdmENp3c6ujH3o_22v5hkGIvwq0eFeToUMZTT-LWz-_lcQ1wdZM2fPSFBueLA2CbvXXJLPhyXn6CUwinQ2t0pOJhDW-_tutt74YDmMOX4CrJVADlDLraQj-CypTZnvewdF6wdhlzW3x1dZ6-gExBQmZ_x0IUngvhAcFZoF6mAUuRlpEUFj7C7DHog2l9K2n96QB8_D-BH85sjezMnibYmRYHwEGucJO1hY4ne2WaFkxsTcWo7t7eHrrJbPHzM5-kuPedLfcgJ5q-uL5ctDQHoS9N6V-iBxgZzYF-tHoRBNSVSXpd_PrkXAXDOpfb3ayoAs5OVLJIcKwxvjGAtlgLKRqOxCyN6T4nNT-f4Xp4o-zGQG4ZtcTkAr1bh8Yfwia-4IIKAj52sQzMPs_2z1VZMHoBEmtVZgWFdHrVcOBMFzSa5cfnkl0ZbZ6YnE7DLeE6q8TmfDe1X9Bvk7t2WFx02QG60VPQa1ggEIQjQm1qBOLCFLkMH6vAa
+http://45.184.109.11:80/auth/RI6isVNbPzaW-ji1S154OtyInATOcIsJ6fWWs4iJz4_D12qc-H30qdCSHy3KcJscAk-hgI71WBR4DDw5pRIFwVFHUg8uur1O9kd52ZwiW30UAZRhnKhVNqr90cT8rrN3REO09bhmIkBb6umR7CkiH0-EktK2fL2Fi5R1eQrmaRsDMQVPHKtfPqWnXCjZ1TD4AAmD5OFXjgj429WyEXEzHYUS_DQRauO8RfwQnPIY_Qs4jG3BZ4aETB2F7BwZ6m01tiboaxtMsZ_rGtwYhy3t6bXx9gtTZcsPZcnyrvAAYhSm8EiQ52hscdV18fPtB_rvhuUiQS9ttoUsZVtUiCVteA-SclJIXiazcTt-OxODNPwZG3QvX5uTetV0pJQsbyQbdmEkV1MDKr74aVW7o0wV_ZPE077PqHfm-yVAfSShyRM5ZWi9Py17IiZmZDYYlcicxWpy9g-9or_sVG9fomxEn-M3hXpBMyr5c8CDid1Hdqb5ncBxHWE-WIlQq35WDm06TS2Hv4NhKdIwTl_J3Dzg4Kjub7Qa7xL32JHn3Fmhz8yKk3_ur2y7FL1GM_n7sRBlSrVUm4EZHfHTH5Y7JHzb4cRGzgmvjasO3I2MVYSkMErCwBrEhSjQGNJ5fwMZ5sfA
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Peliculas",HBO Latin America
 https://streaming.onnethn.com/HBO/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Peliculas",HBO 2 Latin America
 http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Peliculas",HBO+ Latin America
-http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Peliculas",HBO Family Latin America
 http://45.171.64.30:6060/play/a00k/index.m3u8
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" group-title="Peliculas",HBO Xtreme Latin America
-http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 #EXTINF:-1 tvg-id="CinemaxLatinAmerica.us" tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Peliculas",Cinemax Latin America
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 #EXTINF:-1 tvg-id="CinemaxHits.us" tvg-logo="https://i.ibb.co/Kp7m2G19/IMG-2477.png" group-title="Peliculas",Cinemax Hits
@@ -46,7 +42,7 @@ http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="Peliculas",Sony Movies Latin America
 https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="Peliculas",Sony Channel Andes
-http://15.204.246.24:8080/SonyHD/index.m3u8
+http://190.93.224.42/SONY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="Peliculas",Studio Universal Latin America
 http://45.171.64.30:2000/play/a04o/index.m3u8
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" group-title="Peliculas",Universal TV Latin America
@@ -66,7 +62,7 @@ https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmArts.ar" tvg-logo="https://i.imgur.com/ukdmEKD.png" group-title="Peliculas",Film & Arts
 http://200.115.120.1:8000/play/ca131/index.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Peliculas",Star Channel Latin America
-http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
+http://38.250.174.39:8199/play/a03k/index.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" group-title="Series",TNT Novelas
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
 #EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us" group-title="Series",AMC Series Latin America
@@ -77,3 +73,41 @@ https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8
 http://185.227.34.179:8080/axn-black/index.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.us" tvg-logo="https://i.imgur.com/47IKxmt.png" group-title="Series",AXN White
 http://185.227.34.179:8080/axn-white/index.m3u8
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Infantil",Disney Channel Latin America
+http://181.78.8.199:8000/play/a0dn/index.m3u8
+#EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Infantil",Disney Jr. Latin America
+http://190.14.10.19:16000/play/a02d/index.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Infantil",Cartoon Network Latin America
+http://158.172.217.18:8000/play/a03a/index.m3u8
+#EXTINF:-1 tvg-id="NickelodeonLatinAmerica.us" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Infantil",Nickelodeon Latin America
+http://190.93.224.42/NICK/index.m3u8
+#EXTINF:-1 tvg-id="NickJrLatinAmerica.us" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Infantil",Nick Jr. Latin America
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="Infantil",Discovery Kids Latin America
+http://38.224.231.176:8000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-id="Tooncast.us" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Infantil",Tooncast
+http://45.184.109.11:80/auth/w-1_RAWwjCF_LdQtYWBaTL28oLruxgUFEf_tkBC-JpZZa4xbmwszH-fJo7BLbTzvoPHrDIiqL16mEbJ7CqrgBQLPqKGPiZ67DJ37Z1KQDPakTSUqxsyQUbjaaq73cJxB0uo8T4xRxpaXJRgPK_b5b7-rTlQUMfLiCUBsQw4bL4oh_lfixFBDcEry2a1OW_O-yFiXU_OXdLkwIwQ-E_O538ZAs4c1X7oZx5ixNFTOa7uoq2drfwoUeeMyQ-UIbEFl0LoVLXwU2yG07EFFH8YAzECq04fYZKIjh7nO1nI9ZPbt2NHgZDiAu-VGBGXl3xgPw5s4zFpANZ_yON4ix8E3fESs7MCcEOcMd2A8LQqSE8QGXcAGvd-Wza8O78F1Y0kORqSSJGcS0kGNxriWG8w4TECq4pzQ1iLw3SoNfWE9JqTZ_kc5ZNGsOvfVUXqzmAYx9BPHWdCi2VY7MXSSoITdZRPNUGXh23eZj-dLhl--ACwNgaH4AEsR-XI-mQNconqAHV8Dh17j0J2TqP9GKBUpjIFgcgfjy-Uw8RAxurtu9-1M04f4uGl_k5x5qqgEImk5vxLLiSCOh3YyShj5TT3JdQyRisNiK4zY30nvrMEozwCc94hB6idpqHlc2mg7Ityj
+#EXTINF:-1 tvg-id="Boomerang.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="Infantil",Boomerang
+http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Documentales",Discovery Channel Latin America
+http://45.171.64.30:6060/play/a032/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" tvg-logo="https://i.imgur.com/1pQPxu3.png" group-title="Documentales",Discovery Turbo Latin America
+http://38.134.250.110:8000/play/a01y/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="Documentales",Discovery Science Latin America
+http://45.171.64.30:6060/play/a007/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTheaterLatinAmerica.us" tvg-logo="https://i.imgur.com/AqR0Jkn.png" group-title="Documentales",Discovery Theater Latin America
+http://181.224.200.5:2277/play/a0bj/index.m3u8
+#EXTINF:-1 tvg-id="HistoryLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Documentales",History Latin America
+http://15.204.246.24:8080/HistoryHD/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentales",National Geographic Latin America
+http://190.93.224.42/NAT-GEO/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Documentales",Animal Planet Latin America
+http://200.50.155.180:8010/play/animal/index.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Documentales",Investigation Discovery Latin America
+http://38.250.174.39:8199/play/a03f/index.m3u8
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Documentales",TLC Latin America
+http://38.134.250.110:8000/play/a00n/index.m3u8
+#EXTINF:-1 tvg-id="CNNenEspanol.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="Noticias",CNN en Espanol
+https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Musica",MTV Latin America
+https://streaming.onnethn.com/MTV/playlist.m3u8

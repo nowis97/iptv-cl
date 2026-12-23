@@ -49,3 +49,30 @@ AMCSeriesLatinAmerica.us
 AMCenEspanol.us
 AXNBlack.us
 AXNWhite.us
+
+# Infantil
+DisneyChannelLatinAmerica.ar
+DisneyJrLatinAmerica.ar
+CartoonNetworkLatinAmerica.us
+NickelodeonLatinAmerica.us
+NickJrLatinAmerica.us
+DiscoveryKidsLatinAmerica.us
+Tooncast.us
+Boomerang.us
+
+# Documentales
+DiscoveryChannelLatinAmerica.us
+DiscoveryTurboLatinAmerica.us
+DiscoveryScienceLatinAmerica.us
+DiscoveryTheaterLatinAmerica.us
+HistoryLatinAmerica.us
+NationalGeographicLatinAmerica.us
+AnimalPlanetLatinAmerica.us
+InvestigationDiscoveryLatinAmerica.us
+TLCLatinAmerica.us
+
+# Noticias
+CNNenEspanol.us
+
+# Musica
+MTVLatinAmerica.us

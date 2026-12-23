@@ -10,6 +10,7 @@ from build import (  # noqa: E402
     Stream,
     build_m3u,
     classify,
+    is_discovery_candidate,
     order_streams,
     parse_curated,
     quality_score,
@@ -93,3 +94,33 @@ def test_build_m3u_omite_canales_sin_url():
 def test_build_m3u_incluye_logo():
     ch = Channel(id="X", name="X", group="G", url="http://a", logo="http://l.png")
     assert 'tvg-logo="http://l.png"' in build_m3u([ch])
+
+
+def test_discovery_acepta_latam_de_categoria_util():
+    info = {"id": "HBO.ar", "country": "AR", "categories": ["movies"]}
+    assert is_discovery_candidate(info, set(), set())
+
+
+def test_discovery_rechaza_chile():
+    info = {"id": "TVN.cl", "country": "CL", "categories": ["general"]}
+    assert not is_discovery_candidate(info, set(), set())
+
+
+def test_discovery_rechaza_ya_conocido():
+    info = {"id": "HBO.ar", "country": "AR", "categories": ["movies"]}
+    assert not is_discovery_candidate(info, {"HBO.ar"}, set())
+
+
+def test_discovery_rechaza_bloqueado():
+    info = {"id": "HBO.ar", "country": "AR", "categories": ["movies"]}
+    assert not is_discovery_candidate(info, set(), {"HBO.ar"})
+
+
+def test_discovery_rechaza_categoria_irrelevante():
+    info = {"id": "X.ar", "country": "AR", "categories": ["religion"]}
+    assert not is_discovery_candidate(info, set(), set())
+
+
+def test_discovery_rechaza_pais_fuera_de_latam():
+    info = {"id": "X.us", "country": "US", "categories": ["movies"]}
+    assert not is_discovery_candidate(info, set(), set())

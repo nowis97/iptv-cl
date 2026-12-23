@@ -42,7 +42,7 @@ Para encontrar ids: `python build.py --search espn`.
 |---|---|
 | `docs/premium.m3u` | Tus canales curados, solo los vivos |
 | `docs/chile.m3u` | Todos los chilenos (los sin verificar van igual) |
-| `docs/descubiertos.m3u` | Chilenos vivos que no están en `channels.txt` |
+| `docs/descubiertos.m3u` | Canales LatAm (fuera de Chile) vivos que no tienes en `channels.txt` |
 | `docs/status.json` | Estado por canal |
 | `docs/index.html` | Tabla con semáforo |
 
@@ -62,6 +62,14 @@ día a las 3 AM; la tele la relee cuando abres la app.
 | Chile (todos) | `https://nowis97.github.io/iptv-cl/chile.m3u` |
 | Descubiertos | `https://nowis97.github.io/iptv-cl/descubiertos.m3u` |
 | Estado | `https://nowis97.github.io/iptv-cl/` |
+
+## Descubrimiento
+
+Los canales de LatAm (fuera de Chile) de las categorías películas, series, deportes,
+infantil, documentales, noticias y música que estén vivos y no tengas en `channels.txt`
+van a `docs/descubiertos.m3u`. No se agregan solos a `premium.m3u`: tú decides.
+
+Los chilenos no aparecen ahí porque ya van completos en `chile.m3u`.
 
 ## Regla de oro
 

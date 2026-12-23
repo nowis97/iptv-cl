@@ -32,6 +32,15 @@ TIMEOUT = 8
 WORKERS = 40
 HOME_COUNTRY = "CL"
 
+# Descubrimiento: canales LatAm de las categorías que importan, fuera de Chile
+# (los chilenos ya van completos en chile.m3u, así que ahí no hay nada que descubrir).
+LATAM = {
+    "AR", "MX", "CO", "PE", "BR", "UY", "PY", "BO", "EC",
+    "VE", "CR", "PA", "DO", "GT", "SV", "HN", "NI", "CU", "PR",
+}
+DISCOVERY_CATEGORIES = {"movies", "series", "sports", "kids", "documentary", "news", "music"}
+DISCOVERY_LIMIT = 400
+
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
 CURATED = ROOT / "channels.txt"
@@ -111,6 +120,16 @@ def parse_curated(text: str) -> list[tuple[str, str]]:
             continue
         entries.append((group, line))
     return entries
+
+
+def is_discovery_candidate(info: dict, known: set[str], blocked: set[str]) -> bool:
+    """¿Vale la pena probar este canal para descubiertos?"""
+    cid = info.get("id")
+    if not cid or cid in known or cid in blocked:
+        return False
+    if info.get("country") not in LATAM:
+        return False
+    return bool(set(info.get("categories") or []) & DISCOVERY_CATEGORIES)
 
 
 def build_m3u(channels: list[Channel]) -> str:
@@ -238,29 +257,44 @@ def build(catalog, curated_entries, limit=None, do_probe=True) -> tuple[list, li
             seen.add(cid)
 
     home: list[Channel] = []
+    home_ids: set[str] = set()
     for cid, info in meta.items():
         if info.get("country") != HOME_COUNTRY or cid in blocked or cid in seen:
             continue
         ch = make_channel(cid, meta, streams, logos, "Chile")
         if ch and ch.streams:
             home.append(ch)
+            home_ids.add(cid)
     home.sort(key=lambda c: c.name)
+
+    # descubiertos: LatAm fuera de Chile, en las categorías que importan.
+    # Los chilenos no entran porque ya van completos en chile.m3u.
+    known = seen | home_ids
+    pool_channels: list[Channel] = []
+    for cid, info in meta.items():
+        if not is_discovery_candidate(info, known, blocked):
+            continue
+        ch = make_channel(cid, meta, streams, logos, "Descubiertos")
+        if ch and ch.streams:
+            pool_channels.append(ch)
+    pool_channels.sort(key=lambda c: c.name)
+    pool_channels = pool_channels[:DISCOVERY_LIMIT]
 
     if limit:
         curated = curated[:limit]
         home = home[:limit]
 
+    everything = curated + home + pool_channels
     if do_probe:
         with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-            list(pool.map(verify_channel, curated + home))
+            list(pool.map(verify_channel, everything))
     else:
-        for ch in curated + home:
+        for ch in everything:
             ordered = order_streams(ch.streams)
             ch.status = "ok"
             ch.url = ordered[0].url if ordered else None
 
-    # descubiertos: CL vivos que no están curados
-    discovered = [c for c in home if c.status == "ok"]
+    discovered = [c for c in pool_channels if c.status == "ok"]
     return curated, home, discovered
 
 
@@ -292,7 +326,9 @@ def publish(curated, home, discovered) -> None:
                 "attempts": c.attempts,
                 "url": c.url,
             }
-            for c in sorted(curated + home, key=lambda c: (c.group, c.name))
+            for c in sorted(
+                curated + home + discovered, key=lambda c: (c.group, c.name)
+            )
         ],
     }
     (DOCS / "status.json").write_text(
