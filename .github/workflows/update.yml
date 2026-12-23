@@ -25,7 +25,9 @@ jobs:
           python-version: "3.12"
 
       - name: Tests
-        run: python -m pytest tests -q
+        run: |
+          python -m pip install --quiet pytest
+          python -m pytest tests -q
 
       - name: Generar listas
         run: python build.py
