@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-23T18:49:27+00:00",
+  "generated": "2026-12-23T18:55:11+00:00",
   "counts": {
-    "premium": 37,
+    "premium": 39,
     "chile": 200,
-    "descubiertos": 173
+    "descubiertos": 175
   },
   "channels": [
     {
@@ -13,7 +13,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://dai.google.com/linear/hls/pa/event/Nftd0fM2SXasfDlRphvUsg/stream/efe045a5-ba59-4574-be00-e535bfbb3b8f:SCL2/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/Nftd0fM2SXasfDlRphvUsg/stream/0421e113-e721-4aab-9ddd-f0ce1c8c2063:CHS/master.m3u8"
     },
     {
       "id": "13Humor.cl",
@@ -22,7 +22,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://dai.google.com/linear/hls/pa/event/cKWySXKgSK-SzlJmESkOWw/stream/9a3ef360-be8b-4900-95f0-60d74dddad1c:SCL2/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/cKWySXKgSK-SzlJmESkOWw/stream/059f81a6-5b5d-44a4-8c3b-cc8fedb39be1:MRN2/master.m3u8"
     },
     {
       "id": "13Kids.cl",
@@ -31,7 +31,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://dai.google.com/linear/hls/pa/event/LhHrVtyeQkKZ-Ye_xEU75g/stream/25755e1b-574c-485c-8e64-c8eb50cfc075:SCL2/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/LhHrVtyeQkKZ-Ye_xEU75g/stream/8a4baefc-0d11-4b16-8314-b1432da26f8a:CHS/master.m3u8"
     },
     {
       "id": "13Realities.cl",
@@ -40,7 +40,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://dai.google.com/linear/hls/pa/event/g7_JOM0ORki9SR5RKHe-Kw/stream/b49b3206-fd89-437f-a8f2-22fd5a4f7aa5:SCL2/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/g7_JOM0ORki9SR5RKHe-Kw/stream/ba966afd-85e5-4abe-9b2a-a56693f90467:MRN2/master.m3u8"
     },
     {
       "id": "13C.cl",
@@ -49,7 +49,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://dai.google.com/linear/hls/pa/event/GI-9cp_bT8KcerLpZwkuhw/stream/2482b1a2-d27e-4d8f-9334-cf00236cdfbe:SCL2/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/GI-9cp_bT8KcerLpZwkuhw/stream/76851b18-e60f-49da-90e5-45fe3453a50e:DLS/master.m3u8"
     },
     {
       "id": "13T.cl",
@@ -58,7 +58,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://dai.google.com/linear/hls/pa/event/f4TrySe8SoiGF8Lu3EIq1g/stream/59e7da7c-f245-4d91-be8d-bbe7b5e06966:SCL2/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/f4TrySe8SoiGF8Lu3EIq1g/stream/9d4794f8-6af4-4dfe-88ad-0ba352a4b1aa:CHS/master.m3u8"
     },
     {
       "id": "151BPB.cl",
@@ -94,7 +94,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://jireh-4-hls-video-cl-movistar.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8?dpssid=0fbd5b280d8f0d54658c7f00&sid=d854aa90c6bdcf9f5835754c&ndvc=1"
+      "url": "https://jireh-5-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8?dpssid=eec013078271e80eb2f2837c&sid=3e7f875d630e7b0b238269e5&ndvc=1"
     },
     {
       "id": "AERadioTV.cl",
@@ -121,7 +121,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://jireh-5-hls-video-cl-movistar.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8?dpssid=6b67b809cf6481cf07479867&sid=915beecc99b4966619ba23c7&ndvc=1"
+      "url": "https://jireh-5-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8?dpssid=a6535c63e415a97d89a60794&sid=84caaafbc9cccd43756d1e81&ndvc=1"
     },
     {
       "id": "AlternativaTV.cl",
@@ -184,7 +184,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://jireh-8-hls-video-cl-movistar.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8?dpssid=70b27b06e357b3259d6c79cc&sid=330564939343fa6b6a08b603&ndvc=1"
+      "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8?dpssid=4ce8fa03bced374bdeac7a01&sid=c95829a76949e5a81fc236ca&ndvc=1"
     },
     {
       "id": "BuinSomosTodos.cl",
@@ -335,8 +335,8 @@
       "name": "Caracola TV",
       "group": "Chile",
       "country": "CL",
-      "status": "ok",
-      "attempts": 1,
+      "status": "unverified",
+      "attempts": 2,
       "url": "https://wifispeed.trapemn.tv:1936/comunales/caracola-tv/chunks.m3u8"
     },
     {
@@ -364,7 +364,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://dai.google.com/linear/hls/pa/event/R6cwOFyHQXaW6-kMcfWYKA/stream/56b9721c-ac7a-4ce5-873b-c245da9949b4:SCL2/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/R6cwOFyHQXaW6-kMcfWYKA/stream/b84fd620-adfe-4d3e-bd05-98c470e3051f:MRN2/master.m3u8"
     },
     {
       "id": "ChiloeRed25.cl",
@@ -470,7 +470,7 @@
       "name": "Decima TV",
       "group": "Chile",
       "country": "CL",
-      "status": "unverified",
+      "status": "ok",
       "attempts": 2,
       "url": "https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8"
     },
@@ -526,7 +526,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://jireh-3-hls-video-cl-movistar.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8?dpssid=fde9d20c5ba9e3806520f4bb&sid=f6e6d7b592684efac67eda41&ndvc=1"
+      "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8?dpssid=d1cd8d186475af2477af7aef&sid=d9e353bc9e99a979944ff147&ndvc=1"
     },
     {
       "id": "ElRadar.cl",
@@ -614,8 +614,8 @@
       "name": "FM Plus TV",
       "group": "Chile",
       "country": "CL",
-      "status": "unverified",
-      "attempts": 2,
+      "status": "ok",
+      "attempts": 1,
       "url": "https://v2.tustreaming.cl/fmplus/index.m3u8"
     },
     {
@@ -697,7 +697,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://pantera1-100gb-cl-movistar.dps.live/itv/itv.smil/playlist.m3u8"
+      "url": "https://unlimited1-us.dps.live/itv/itv.smil/playlist.m3u8"
     },
     {
       "id": "IquiqueTV.cl",
@@ -778,7 +778,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://jireh-9-hls-video-cl-movistar.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8?dpssid=f471bf18b84e6c290d415e00a4e389c4&sid=e06dd46d1d54eb34a130b066&ndvc=0"
+      "url": "https://jireh-6-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8?dpssid=eb7ba0ff598b35f5c799ee584797f872&sid=b8dcb8b33002bfb06fde2240&ndvc=0"
     },
     {
       "id": "LaNuestra.cl",
@@ -787,7 +787,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://jireh-10-hls-video-cl-movistar.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8?dpssid=1a4f44dd4e43d6661c5bded1&sid=40e9d2158c33570776de852e&ndvc=1"
+      "url": "https://jireh-5-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8?dpssid=5dc30abb6c229943ff89a23c&sid=c9e04988f9efcc7e29ea514a&ndvc=1"
     },
     {
       "id": "LaPopularTV.cl",
@@ -868,7 +868,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "http://ats-edge-lcon-3.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD"
+      "url": "http://ats-edge-iqui-1.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD"
     },
     {
       "id": "Mega2.cl",
@@ -1012,7 +1012,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://jireh-4-hls-video-cl-movistar.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/pautatv/pautatv.smil/playlist.m3u8?dpssid=4194aa25bb2d37d7373e9f68&sid=3ba07b02879555dbf2eb92d2&ndvc=1"
+      "url": "https://jireh-5-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/pautatv/pautatv.smil/playlist.m3u8?dpssid=a43c636a0ebeea73571dbbdc&sid=7784b2cf255aeeacf484cdd7&ndvc=1"
     },
     {
       "id": "PichilemuTV.cl",
@@ -1028,8 +1028,8 @@
       "name": "Polar TV",
       "group": "Chile",
       "country": "CL",
-      "status": "unverified",
-      "attempts": 2,
+      "status": "ok",
+      "attempts": 1,
       "url": "https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8"
     },
     {
@@ -1048,7 +1048,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://pantera1-100gb-cl-movistar.dps.live/pucontv/pucontv.smil/playlist.m3u8"
+      "url": "https://unlimited1-us.dps.live/pucontv/pucontv.smil/playlist.m3u8"
     },
     {
       "id": "PuranoticiaTV.cl",
@@ -1435,7 +1435,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8?token=1WEyJv%2F7M0Qfwqbv6De11S1DYtwZkT9SroC8nj5UawQ%3D"
+      "url": "https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8?token=ijTBu6eHi5bSln28tRz4kzCHWM%2FuoQkiuWFWEQX0Jfc%3D"
     },
     {
       "id": "SuyaiTV.cl",
@@ -1462,7 +1462,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://jireh-1-hls-video-cl-movistar.dps.live/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?dpssid=c3d81d7cedc2f16acc2f027f&sid=091fd265c0e6734b6301146d&ndvc=1"
+      "url": "https://jireh-7-hls-video-us-isp.dps.live/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?dpssid=fb1a9a8b4b46f3290488d294&sid=74364ebddd5a94acd5ef4c0b&ndvc=1"
     },
     {
       "id": "TNE.cl",
@@ -1507,7 +1507,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://jireh-9-hls-video-cl-movistar.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?dpssid=522da231201613efeb4e76fc7f392a21&sid=7a89b1c2c05d4893af41ab8e&ndvc=0"
+      "url": "https://jireh-7-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?dpssid=a0554702cb6ae6c5aa29f142e319ae65&sid=c6872883c1dd247c5154bb46&ndvc=0"
     },
     {
       "id": "TV5Linares.cl",
@@ -1660,7 +1660,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "url": "https://jireh-3-hls-video-cl-movistar.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/turno/turno.smil/playlist.m3u8?dpssid=297c7e1ac7a957dc45aa47ec&sid=4b67bd28e4ba4e569959e950&ndvc=1"
+      "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/turno/turno.smil/playlist.m3u8?dpssid=c5d9dbc01f13eb9a6d1299b4&sid=295b999c0ea6da92fc68f371&ndvc=1"
     },
     {
       "id": "ULosLagosTV.cl",
@@ -1858,7 +1858,7 @@
       "country": "AR",
       "status": "ok",
       "attempts": 1,
-      "url": "http://45.184.109.11:80/auth/RI6isVNbPzaW-ji1S154OtyInATOcIsJ6fWWs4iJz4_D12qc-H30qdCSHy3KcJscAk-hgI71WBR4DDw5pRIFwVFHUg8uur1O9kd52ZwiW32dBfn7EVKqSpKSId1Jt_akJQEhkJMGhBQTdmENp3c6ujH3o_22v5hkGIvwq0eFeToUMZTT-LWz-_lcQ1wdZM2fPSFBueLA2CbvXXJLPhyXn6CUwinQ2t0pOJhDW-_tutt74YDmMOX4CrJVADlDLraQj-CypTZnvewdF6wdhlzW3x1dZ6-gExBQmZ_x0IUngvhAcFZoF6mAUuRlpEUFj7C7DHog2l9K2n96QB8_D-BH85sjezMnibYmRYHwEGucJO1hY4ne2WaFkxsTcWo7t7eHbFKbT3Rxx6GXNfzkK6Kp23TO-f93KShWD6mgxeECbqcaSW7QpxlsIKf41kjJxpLlSynfVKkZWZFOC5QNBPIjVMoxZxgt-P8Vg_E7EexVHojecZcydn75F7QfrKrjuQTFv6bt2Wnp1ffWoY1rv8XYGCtzzPrlKFS5_OFWyllXoTwm1MuXKEuHRz709cj_PWXOyDd8mz3LozikvjdZ-OkeVaAfAe2cUSZS--cES-SFi_9zc2Kp8rd8ySh4GjdEm04w"
+      "url": "http://45.184.109.11:80/auth/RI6isVNbPzaW-ji1S154OtyInATOcIsJ6fWWs4iJz4_D12qc-H30qdCSHy3KcJscAk-hgI71WBR4DDw5pRIFwVFHUg8uur1O9kd52ZwiW32dBfn7EVKqSpKSId1Jt_akJQEhkJMGhBQTdmENp3c6ujH3o_22v5hkGIvwq0eFeToUMZTT-LWz-_lcQ1wdZM2fPSFBueLA2CbvXXJLPhyXn6CUwinQ2t0pOJhDW-_tutt74YDmMOX4CrJVADlDLraQj-CypTZnvewdF6wdhlzW3x1dZ6-gExBQmZ_x0IUngvhAcFZoF6mAUuRlpEUFj7C7DHog2l9K2n96QB8_D-BH85sjezMnibYmRYHwEGucJO1hY4ne2WaFkxsTcWo7t7eHrrJbPHzM5-kuPedLfcgJ5q-uL5ctDQHoS9N6V-iBxgZzYF-tHoRBNSVSXpd_PrkXAXDOpfb3ayoAs5OVLJIcKwxvjGAtlgLKRqOxCyN6T4nNT-f4Xp4o-zGQG4ZtcTkAr1bh8Yfwia-4IIKAj52sQzMPs_2z1VZMHoBEmtVZgWFdHrVcOBMFzSa5cfnkl0ZbZ6YnE7DLeE6q8TmfDe1X9Bvk7t2WFx02QG60VPQa1ggEIQjQm1qBOLCFLkMH6vAa"
     },
     {
       "id": "ESPN8TheOcho.us",
@@ -2018,7 +2018,7 @@
       "name": "HBO Pop Latin America",
       "group": "Peliculas",
       "country": "US",
-      "status": "geo",
+      "status": "dead",
       "attempts": 2,
       "url": null
     },
@@ -2036,18 +2036,18 @@
       "name": "HBO Xtreme Latin America",
       "group": "Peliculas",
       "country": "US",
-      "status": "geo",
-      "attempts": 4,
-      "url": null
+      "status": "ok",
+      "attempts": 1,
+      "url": "http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8"
     },
     {
       "id": "HBOPlusLatinAmerica.us",
       "name": "HBO+ Latin America",
       "group": "Peliculas",
       "country": "US",
-      "status": "geo",
-      "attempts": 2,
-      "url": null
+      "status": "ok",
+      "attempts": 1,
+      "url": "http://15.204.246.24:8080/HBOPlusHD/index.m3u8"
     },
     {
       "id": "SonyChannelAndes.us",
@@ -2055,8 +2055,8 @@
       "group": "Peliculas",
       "country": "US",
       "status": "ok",
-      "attempts": 2,
-      "url": "http://190.93.224.42/SONY-CHANNEL/index.m3u8"
+      "attempts": 1,
+      "url": "http://15.204.246.24:8080/SonyHD/index.m3u8"
     },
     {
       "id": "SonyMoviesLatinAmerica.us",
@@ -2082,8 +2082,8 @@
       "group": "Peliculas",
       "country": "US",
       "status": "ok",
-      "attempts": 2,
-      "url": "http://38.250.174.39:8199/play/a03k/index.m3u8"
+      "attempts": 1,
+      "url": "http://15.204.246.24:8080/STARCHANNELHD/index.m3u8"
     },
     {
       "id": "Starz.us",
