@@ -1,0 +1,67 @@
+# iptv-cl
+
+Bot que genera listas IPTV verificadas para tu tele, todos los días, sin que toques nada.
+
+Toma la API de [iptv-org](https://github.com/iptv-org/iptv), se queda con los canales que
+te interesan, prueba **todos** los streams de cada uno y publica el `.m3u` con el que sí
+responde.
+
+## Por qué
+
+La lista pública de iptv-org trae un solo stream por canal, y suele ser el caído. TVN
+tiene 6 streams en la API; el `.m3u` publica el que devuelve 403. Este bot prueba los 6 y
+usa el que funciona.
+
+## Uso
+
+```bash
+python build.py                    # corrida completa
+python build.py --no-probe         # sin verificar (rápido)
+python build.py --limit 20         # tope por lista
+python build.py --search hbo       # buscar ids para channels.txt
+```
+
+Solo stdlib, sin dependencias. Los tests usan pytest.
+
+## Configurar
+
+Edita `channels.txt`: un grupo por línea con `# Nombre`, y debajo un id de canal por
+línea. Los canales chilenos entran solos, no hay que listarlos.
+
+```
+# Deportes
+ESPN2LatinAmerica.us
+TyCSports.ar
+```
+
+Para encontrar ids: `python build.py --search espn`.
+
+## Salidas
+
+| Archivo | Contenido |
+|---|---|
+| `docs/premium.m3u` | Tus canales curados, solo los vivos |
+| `docs/chile.m3u` | Todos los chilenos (los sin verificar van igual) |
+| `docs/descubiertos.m3u` | Chilenos vivos que no están en `channels.txt` |
+| `docs/status.json` | Estado por canal |
+| `docs/index.html` | Tabla con semáforo |
+
+## En la tele
+
+1. Instala **SS IPTV** desde el Smart Hub de Samsung.
+2. Abre la app y anota el código de conexión.
+3. En `ss-iptv.com` → Playlist Editor → pega el código y la URL de tu lista.
+4. Reinicia la app.
+
+La URL es `https://TU-USUARIO.github.io/iptv-cl/premium.m3u`. Se actualiza sola cada
+día a las 3 AM; la tele la relee cuando abres la app.
+
+## Regla de oro
+
+Si un canal chileno no responde, **igual se publica** marcado `sin verificar`. Un fallo
+de red pasajero nunca te saca TVN de la lista.
+
+## Licencia
+
+El código es tuyo. Los streams son de terceros: los canales de cable son
+re-transmisiones que alguien más está regalando por internet.
