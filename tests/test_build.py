@@ -10,10 +10,14 @@ from build import (  # noqa: E402
     Stream,
     build_m3u,
     classify,
+    days_between,
     is_discovery_candidate,
+    is_stable,
     order_streams,
     parse_curated,
     quality_score,
+    record_status,
+    uptime,
 )
 
 
@@ -124,3 +128,90 @@ def test_discovery_rechaza_categoria_irrelevante():
 def test_discovery_rechaza_pais_fuera_de_latam():
     info = {"id": "X.us", "country": "US", "categories": ["movies"]}
     assert not is_discovery_candidate(info, set(), set())
+
+
+# --------------------------------------------------------------- uptime
+
+
+def test_uptime_todo_vivo():
+    assert uptime("ooooo") == 1.0
+
+
+def test_uptime_mitad():
+    assert uptime("ooxx") == 0.5
+
+
+def test_uptime_ignora_dias_sin_dato():
+    assert uptime("oo--") == 1.0
+
+
+def test_uptime_sin_datos_es_none():
+    assert uptime("---") is None
+    assert uptime("") is None
+
+
+def test_estable_sin_historial_pasa():
+    assert is_stable("")
+
+
+def test_estable_con_pocas_muestras_pasa():
+    assert is_stable("xo")  # 2 muestras < 3
+
+
+def test_estable_apto():
+    assert is_stable("ooox")
+
+
+def test_inestable_se_descarta():
+    assert not is_stable("xxox")
+
+
+def test_record_agrega_al_final():
+    history = {"A": "oo"}
+    record_status(history, "A", "ok")
+    assert history["A"] == "ooo"
+
+
+def test_record_rellena_huecos():
+    history = {"A": "oo"}
+    record_status(history, "A", "ok", gap_days=3)
+    assert history["A"] == "oo--o"
+
+
+def test_record_recorta_a_la_ventana():
+    history = {"A": "o" * 30}
+    record_status(history, "A", "dead", length=30)
+    assert len(history["A"]) == 30
+    assert history["A"].endswith("x")
+
+
+def test_record_mapea_estados():
+    history = {}
+    for status, expected in [
+        ("ok", "o"),
+        ("geo", "x"),
+        ("dead", "x"),
+        ("unverified", "x"),
+        ("unknown", "-"),
+    ]:
+        history.clear()
+        record_status(history, "C", status)
+        assert history["C"] == expected
+
+
+def test_record_canal_nuevo():
+    history = {}
+    record_status(history, "NUEVO", "ok")
+    assert history["NUEVO"] == "o"
+
+
+def test_record_estado_desconocido_es_guion():
+    history = {}
+    record_status(history, "X", "unknown")
+    assert history["X"] == "-"
+
+
+def test_days_between():
+    assert days_between("2026-12-20", "2026-12-23") == 3
+    assert days_between("2026-12-23", "2026-12-23") == 0
+    assert days_between("basura", "2026-12-23") == 0

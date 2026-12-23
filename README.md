@@ -43,8 +43,9 @@ Para encontrar ids: `python build.py --search espn`.
 | `docs/premium.m3u` | Tus canales curados, solo los vivos |
 | `docs/chile.m3u` | Todos los chilenos (los sin verificar van igual) |
 | `docs/descubiertos.m3u` | Canales LatAm (fuera de Chile) vivos que no tienes en `channels.txt` |
-| `docs/status.json` | Estado por canal |
-| `docs/index.html` | Tabla con semáforo |
+| `docs/status.json` | Estado por canal, con uptime |
+| `docs/history.json` | Historial de 30 días (un carácter por día) |
+| `docs/index.html` | Tabla con semáforo y uptime |
 
 ## En la tele
 
@@ -70,6 +71,20 @@ infantil, documentales, noticias y música que estén vivos y no tengas en `chan
 van a `docs/descubiertos.m3u`. No se agregan solos a `premium.m3u`: tú decides.
 
 Los chilenos no aparecen ahí porque ya van completos en `chile.m3u`.
+
+## Historial de uptime
+
+Cada corrida anota el estado del canal en `docs/history.json`: un carácter por día
+(`o` vivo, `x` falló, `-` sin dato), ventana de 30 días. Son ~12 KB para 550 canales.
+
+Con eso el bot calcula el uptime real y **deja fuera de `premium.m3u` los canales que
+funcionan menos del 75% de los días**. La regla tiene dos escapes:
+
+- Canal sin historial suficiente (menos de 3 días) → pasa igual.
+- Canal chileno → siempre pasa, por la regla de oro.
+
+El efecto es que la lista se limpia sola con el tiempo: los streams que parpadean
+desaparecen, los estables se quedan.
 
 ## Regla de oro
 

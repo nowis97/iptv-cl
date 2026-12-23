@@ -20,7 +20,7 @@ import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 API = "https://iptv-org.github.io/api"
@@ -40,6 +40,12 @@ LATAM = {
 }
 DISCOVERY_CATEGORIES = {"movies", "series", "sports", "kids", "documentary", "news", "music"}
 DISCOVERY_LIMIT = 400
+
+# Historial de uptime: una letra por día (o = vivo, x = falló, - = sin dato).
+HISTORY_DAYS = 30
+MIN_UPTIME = 0.75
+MIN_SAMPLES = 3
+STATUS_CHAR = {"ok": "o", "unverified": "x", "geo": "x", "dead": "x", "unknown": "-"}
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
@@ -130,6 +136,64 @@ def is_discovery_candidate(info: dict, known: set[str], blocked: set[str]) -> bo
     if info.get("country") not in LATAM:
         return False
     return bool(set(info.get("categories") or []) & DISCOVERY_CATEGORIES)
+
+
+def uptime(series: str) -> float | None:
+    """Proporción de días vivos sobre los días con dato. None si no hay datos."""
+    observed = [c for c in series if c in "ox"]
+    if not observed:
+        return None
+    return observed.count("o") / len(observed)
+
+
+def is_stable(series: str, min_uptime: float = MIN_UPTIME, min_samples: int = MIN_SAMPLES) -> bool:
+    """¿Pasa el filtro de estabilidad? Sin historial suficiente, pasa siempre."""
+    value = uptime(series)
+    if value is None:
+        return True
+    if sum(1 for c in series if c in "ox") < min_samples:
+        return True
+    return value >= min_uptime
+
+
+def record_status(
+    history: dict[str, str],
+    channel_id: str,
+    status: str,
+    gap_days: int = 0,
+    length: int = HISTORY_DAYS,
+) -> dict[str, str]:
+    """Agrega el estado de hoy al historial, rellenando los días sin corrida."""
+    series = history.get(channel_id, "")
+    if gap_days > 1:
+        series += "-" * (gap_days - 1)
+    series += STATUS_CHAR.get(status, "-")
+    history[channel_id] = series[-length:]
+    return history
+
+
+def days_between(older: str, newer: str) -> int:
+    """Días entre dos fechas ISO (YYYY-MM-DD). Negativo si el orden se invierte."""
+    try:
+        return (date.fromisoformat(newer) - date.fromisoformat(older)).days
+    except (ValueError, TypeError):
+        return 0
+
+
+def load_history(path: Path) -> tuple[dict[str, str], str]:
+    """Devuelve (series por canal, fecha de la última corrida)."""
+    if not path.exists():
+        return {}, ""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return {}, ""
+    return data.get("channels", {}), data.get("updated", "")
+
+
+def save_history(path: Path, history: dict[str, str], today: str) -> None:
+    payload = {"updated": today, "days": HISTORY_DAYS, "channels": history}
+    path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def build_m3u(channels: list[Channel]) -> str:
@@ -298,15 +362,18 @@ def build(catalog, curated_entries, limit=None, do_probe=True) -> tuple[list, li
     return curated, home, discovered
 
 
-def publish(curated, home, discovered) -> None:
+def publish(curated, home, discovered, history=None) -> None:
     DOCS.mkdir(exist_ok=True)
+    history = history or {}
 
-    premium = [c for c in curated if c.status == "ok"]
+    alive = [c for c in curated if c.status == "ok"]
+    premium = [c for c in alive if is_stable(history.get(c.id, ""))]
     chile = [c for c in home if c.url]
+    stable_discovery = [c for c in discovered if is_stable(history.get(c.id, ""))]
 
     (DOCS / "premium.m3u").write_text(build_m3u(premium), encoding="utf-8")
     (DOCS / "chile.m3u").write_text(build_m3u(chile), encoding="utf-8")
-    (DOCS / "descubiertos.m3u").write_text(build_m3u(discovered), encoding="utf-8")
+    (DOCS / "descubiertos.m3u").write_text(build_m3u(stable_discovery), encoding="utf-8")
 
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     payload = {
@@ -314,7 +381,7 @@ def publish(curated, home, discovered) -> None:
         "counts": {
             "premium": len(premium),
             "chile": len(chile),
-            "descubiertos": len(discovered),
+            "descubiertos": len(stable_discovery),
         },
         "channels": [
             {
@@ -324,6 +391,8 @@ def publish(curated, home, discovered) -> None:
                 "country": c.country,
                 "status": c.status,
                 "attempts": c.attempts,
+                "uptime": uptime(history.get(c.id, "")),
+                "stable": is_stable(history.get(c.id, "")),
                 "url": c.url,
             }
             for c in sorted(
@@ -336,7 +405,13 @@ def publish(curated, home, discovered) -> None:
     )
     (DOCS / "index.html").write_text(render_html(payload), encoding="utf-8")
 
-    print(f"premium={len(premium)} chile={len(chile)} descubiertos={len(discovered)}")
+    unstable = len(alive) - len(premium)
+    print(
+        f"premium={len(premium)} chile={len(chile)} "
+        f"descubiertos={len(stable_discovery)}"
+        + (f" | sin senal: {len(curated) - len(alive)}" if len(curated) > len(alive) else "")
+        + (f" | inestables: {unstable}" if unstable else "")
+    )
 
 
 def render_html(payload: dict) -> str:
@@ -353,7 +428,8 @@ def render_html(payload: dict) -> str:
         rows.append(
             f"<tr><td>{c['name']}</td><td>{c['group']}</td>"
             f"<td>{c['country']}</td>"
-            f"<td><span class='b {badge}'>{label}</span></td></tr>"
+            f"<td><span class='b {badge}'>{label}</span></td>"
+            f"<td class='up'>{_fmt_uptime(c.get('uptime'))}</td></tr>"
         )
     counts = payload["counts"]
     return f"""<!doctype html>
@@ -370,6 +446,7 @@ def render_html(payload: dict) -> str:
  .ok{{background:#dcfce7;color:#166534}} .geo{{background:#fef3c7;color:#92400e}}
  .dead{{background:#fee2e2;color:#991b1b}}
  .meta{{color:#666;font-size:.85rem}}
+ .up{{color:#666;font-variant-numeric:tabular-nums}}
 </style></head><body>
 <h1>Listas IPTV</h1>
 <p class="meta">Actualizado: {payload['generated']} &middot;
@@ -377,10 +454,15 @@ premium {counts['premium']} &middot; chile {counts['chile']} &middot;
 descubiertos {counts['descubiertos']}</p>
 <p>URL para la TV:<br><code>premium.m3u</code> &middot;
 <code>chile.m3u</code> &middot; <code>descubiertos.m3u</code></p>
-<table><thead><tr><th>Canal</th><th>Grupo</th><th>Pais</th><th>Estado</th></tr></thead>
+<table><thead><tr><th>Canal</th><th>Grupo</th><th>Pais</th><th>Estado</th>
+<th>Uptime</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table>
 </body></html>
 """
+
+
+def _fmt_uptime(value: float | None) -> str:
+    return "&mdash;" if value is None else f"{value * 100:.0f}%"
 
 
 def search(term: str) -> None:
@@ -429,7 +511,14 @@ def main() -> int:
         print("nada que publicar", file=sys.stderr)
         return 1
 
-    publish(curated, home, discovered)
+    history, last_run = load_history(DOCS / "history.json")
+    today = datetime.now(timezone.utc).date().isoformat()
+    gap = days_between(last_run, today) if last_run else 0
+    for channel in curated + home + discovered:
+        record_status(history, channel.id, channel.status, gap)
+    save_history(DOCS / "history.json", history, today)
+
+    publish(curated, home, discovered, history)
 
     dead = [c.name for c in curated if c.status != "ok"]
     if dead:
