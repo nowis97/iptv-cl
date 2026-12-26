@@ -16,7 +16,7 @@ http://186.33.57.100:8000/play/a2o3/index.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPNPremium.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Deportes",ESPN Premium
-http://45.184.109.11:80/auth/RI6isVNbPzaW-ji1S154OtyInATOcIsJ6fWWs4iJz4_D12qc-H30qdCSHy3KcJscAk-hgI71WBR4DDw5pRIFwVFHUg8uur1O9kd52ZwiW31eIaIa-uOcjq8MXA9alyqigwdVDF3uZoMc3xembnb5Drhbc5wzVT9I68wXLnCMrNsI9Lo_m1cnQfkHpDLzB9RKJZdq57pYClqdtXsJfxM2OxC-heYJ6wq73LeeD2HYVSuVpDnhXFBDJ-r-952Evqo2ZRk0ZSg_JvQx3MR0E5273wCBrlJu2wIi9iIHCr969y_Vw-NzLQORFwWQQ3nsoJykj_AhczPwlNwKEmMlEux6sXT8YDGYpKoKUpE4devO8hcW_zGmTEOcPVB-EFthLI9ONQHOg8VV8YqIfTRHbwADDjOnYU84ih0Km5QPJOYNADwnf98Wi0Tt2GArGtMLW4qncymafc_2n4yp7W6fZW7knuSRiK_q9rcV15uOzbZ-SoSUv0TvyvaDgXuvhJr7e7SNjmsMlA3fFI2DqbezQYQtXrLohfQ0OxiFLLy_mZm9bVFxKLhLTMZpzZkTR4cUy--YROY2FAoKLnnZqJij1OAqj9JN2vU-eKylEUGfHPRZvr7z4qVSsja4v4EJYwFCnmOP
+http://45.184.109.11:80/auth/RI6isVNbPzaW-ji1S154OtyInATOcIsJ6fWWs4iJz4_D12qc-H30qdCSHy3KcJscAk-hgI71WBR4DDw5pRIFwVFHUg8uur1O9kd52ZwiW30lI33gCN_Iw0_6F7lAeJ08Nr3Fo2OYzL4xpS3tbN5_0QA-K3XcJ_mL4ISAX1twfWDpp6DLMzSlE4lcTkfDMb-zcEMUpIbnDvUNgDfrOl5499P0FTSRPvssUjuaFNF_OzQbqG2pD3LGOhFUV_2sGhon5d3x6xIT5CJD79tJo-JDjUzbYsXy2nMySRRJ8ZTBO0PDuV1ax3Fe8sJ36p3fk7hTojN8ISIBRd7qXMyhO6P3qiUwvWLLu4tifKvPemItCrNGi7g8WFURRg2FzczM-EXSCqE8YzSMnEwcqwAa1RGaAiHP3vdmbBwjNsREn9Ra93zXN4fkLBal8oLgWcatL2aEtn8IF7jk5GTFIp1BQwfr4RFxjeiyV-CLKh-l8BNKs6CYJMWGcQuZLwDr2NG2iwbR-DowhOkJV38IyfuHUq6FPKDsplzYfPosWvT1sCgOslOAbnUVpM_MsSUJEMQhU8nPwC-D68HiJZIF4tKbbIRzhsAzCcRKfR9lE24SYbGvKjSV4_RF3TIbXzn18-z1bheY
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Peliculas",HBO Latin America
 https://streaming.onnethn.com/HBO/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Peliculas",HBO 2 Latin America
@@ -56,7 +56,7 @@ http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
 #EXTINF:-1 tvg-id="GoldenPlus.mx" tvg-logo="https://i.imgur.com/OOEkyM2.png" group-title="Peliculas",Golden Plus
 http://45.5.118.152:8000/play/a03p/index.m3u8
 #EXTINF:-1 tvg-id="Cinecanal.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Peliculas",Cinecanal
-http://138.121.15.230:9002/CINECANAL/index.m3u8
+http://38.250.174.39:8199/play/a03c/index.m3u8
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us" tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="Peliculas",TCM Latin America
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="AMCLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Peliculas",AMC Latin America
@@ -68,7 +68,7 @@ http://200.115.120.1:8000/play/ca131/index.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Peliculas",Star Channel Latin America
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" group-title="Series",TNT Novelas
-http://190.93.224.42/TNT-NOVELAS/index.m3u8
+http://38.250.174.39:8199/play/a01k/index.m3u8
 #EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us" group-title="Series",AMC Series Latin America
 https://streaming.onnethn.com/AMC/playlist.m3u8
 #EXTINF:-1 tvg-id="AMCenEspanol.us" tvg-logo="https://i.imgur.com/L1h6W5Q.png" group-title="Series",AMC en Espanol
@@ -90,7 +90,7 @@ https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="Infantil",Discovery Kids Latin America
 http://38.224.231.176:8000/play/a01j/index.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Infantil",Tooncast
-http://45.184.109.11:80/auth/w-1_RAWwjCF_LdQtYWBaTL28oLruxgUFEf_tkBC-JpZZa4xbmwszH-fJo7BLbTzvoPHrDIiqL16mEbJ7CqrgBQLPqKGPiZ67DJ37Z1KQDPaf8ezfSPLCOiKMoaFsvXiEj-Ck7mYQtvd1uYn0ioV5Qt1Br0xVSnfqEHPvcpeuxLoIvo05MyPO-WfpBMkgjKMtymjqewlSdMmB693bQ2THWy3SqI2g2IjQaD99MFC5EPiCS1xUGLr96UXXVE_1jKTRSgL8u0xyCc54HnAq56WvSlSqe1R7xg2l818fLIbDutT4d-eYkF4HSqJggfJ566DWOh25F2ViM9bcu5_BbGqb-YpG1PN4Y5gLNgtOzkiywsFZETbqkmaq4brWx9yeX_DvXXZUE8MTzRbQlmYQ2r6yGvEPn7JCIn35PnFIgrpjC-MPU1hT1jOVTu3-Z4ALqa9UklbnOuowVZYkq_ePsA29qJZKWLVb9dhXLUeMSu5-7Ynxp2gGuNqYX1zZ49Jc9Mk2czdBrCTOndfHftXOnBHzHm8Uapd-4gHTgbujEDObLVDJ8u8ZD7Fh8i_KTMMQcpTGbcZB3X9jPOyuzmAHI87h1kDErSfZvISQ5pBiHaq9TsAuZLHRFCj-95DB6G7jk8or
+http://45.184.109.11:80/auth/w-1_RAWwjCF_LdQtYWBaTL28oLruxgUFEf_tkBC-JpZZa4xbmwszH-fJo7BLbTzvoPHrDIiqL16mEbJ7CqrgBQLPqKGPiZ67DJ37Z1KQDPZbWQSXJnCqBqDsfWGLo0_sK7oS0hFhZzQ2AIstkx-7TYDnOW6ngBa3Z-XZcIwIdfl6zwiJoj17_khu48SqZI_ugnDGEmd1mh4dI89AR9WN4zRCjCxAYWPNiL8M2i1Tl1vEhDsJ4uw6roovdbIYPYITBv5lKnaVlKqAvcQ-HH_ev4r5i3K8BSw6JpYNqgumY3HY9z7dyUl3a-GLU1F38kedOXL0ls8FTUqXZnc-KDHLAFoETsPoioYiVhiYI4Za6pihDasgw5Q5VPf5MBqUx4iHbUeoqJbKSZDjMz5xt-FirEXFE65QUIM7-E4bvIcfkc2Fmcx4Dvu71dKZA6VSwkzB2DuPjWsQNYnlOpNXn08KIfijWPT1HH1Ozad7p96ARm_oZQYJNpHdKizQs7vmLF4lG-VTQuolPDOm0zUY0bHhgkxbnfB5Dc9BsgnPkhxE9MdQkhx8KN2C9p5q_ia0gMs7TLb-XqKWJoRQLZcIetOgFN4O4Y5GnyKQyHz1ocpphw3jEjC4ghI0lv8oow1GaHOh
 #EXTINF:-1 tvg-id="Boomerang.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="Infantil",Boomerang
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Documentales",Discovery Channel Latin America
@@ -106,7 +106,7 @@ http://15.204.246.24:8080/HistoryHD/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentales",National Geographic Latin America
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Documentales",Animal Planet Latin America
-http://200.50.155.180:8010/play/animal/index.m3u8
+https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Documentales",Investigation Discovery Latin America
 http://38.250.174.39:8199/play/a03f/index.m3u8
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Documentales",TLC Latin America
