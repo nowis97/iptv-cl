@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-31T13:43:03+00:00",
+  "generated": "2027-01-01T14:15:05+00:00",
   "counts": {
     "premium": 55,
     "chile": 201,
-    "descubiertos": 291
+    "descubiertos": 281
   },
   "channels": [
     {
@@ -15,7 +15,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://dai.google.com/linear/hls/pa/event/Nftd0fM2SXasfDlRphvUsg/stream/a3add538-4e2f-4254-99d5-6e573e8ac8af:DLS/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/Nftd0fM2SXasfDlRphvUsg/stream/21deb17b-cdd1-4f52-8918-a7bd95808b63:DLS/master.m3u8"
     },
     {
       "id": "13Humor.cl",
@@ -26,7 +26,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://dai.google.com/linear/hls/pa/event/cKWySXKgSK-SzlJmESkOWw/stream/075ba321-2bce-4878-888d-07763b59fdc8:TUL/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/cKWySXKgSK-SzlJmESkOWw/stream/84627bec-660b-43b7-a11f-f51b2f413e3a:MRN2/master.m3u8"
     },
     {
       "id": "13Kids.cl",
@@ -37,7 +37,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://dai.google.com/linear/hls/pa/event/LhHrVtyeQkKZ-Ye_xEU75g/stream/e7d5bf90-5545-43f7-a7c1-e889c051c94e:ATL/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/LhHrVtyeQkKZ-Ye_xEU75g/stream/1e6801ba-4340-4975-a763-d864062b0711:CHS/master.m3u8"
     },
     {
       "id": "13Realities.cl",
@@ -48,7 +48,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://dai.google.com/linear/hls/pa/event/g7_JOM0ORki9SR5RKHe-Kw/stream/f0e1a6df-268c-4601-86e8-32fd16b01104:CHS/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/g7_JOM0ORki9SR5RKHe-Kw/stream/1fbc971b-161e-49dd-8857-8ec17b93eb33:MRN2/master.m3u8"
     },
     {
       "id": "13C.cl",
@@ -59,7 +59,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://dai.google.com/linear/hls/pa/event/GI-9cp_bT8KcerLpZwkuhw/stream/3d2b173d-fdcf-461f-8b54-70c5eec4fa18:ATL/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/GI-9cp_bT8KcerLpZwkuhw/stream/e056d1a2-b33c-40c1-a5de-b954eb128915:TUL/master.m3u8"
     },
     {
       "id": "13T.cl",
@@ -70,7 +70,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://dai.google.com/linear/hls/pa/event/f4TrySe8SoiGF8Lu3EIq1g/stream/a394ef13-9ae9-4d56-a05a-36725cd002b6:DLS/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/f4TrySe8SoiGF8Lu3EIq1g/stream/d3656d48-4f1d-4b6f-b686-65933d1ee22f:CHS/master.m3u8"
     },
     {
       "id": "151BPB.cl",
@@ -114,7 +114,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://jireh-4-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8?dpssid=8f5d1628e5dbd8e96154d6b6&sid=1bff0dcd7f894b715c0c0457&ndvc=1"
+      "url": "https://jireh-3-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8?dpssid=d7a16fff498d52fc4d635c19&sid=2d32ed4e873264a5d0c8a1ec&ndvc=1"
     },
     {
       "id": "AERadioTV.cl",
@@ -134,7 +134,7 @@
       "country": "CL",
       "status": "unverified",
       "attempts": 2,
-      "uptime": 0.5,
+      "uptime": 0.45454545454545453,
       "stable": false,
       "url": "https://streaming.bitsur.cl:3534/live/vdo1102live.m3u8"
     },
@@ -147,7 +147,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8?dpssid=503b989b303e09afc35f19ec&sid=2e47e740a155eb7b5d07a693&ndvc=1"
+      "url": "https://jireh-7-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8?dpssid=d7cc4c3fb4eb23893a5aac4d&sid=e1f58a78c606029c77affaa4&ndvc=1"
     },
     {
       "id": "AlternativaTV.cl",
@@ -224,7 +224,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://jireh-4-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8?dpssid=c070fc8473f2686037fdd7b6&sid=cfa044798bcfb5ef846249fd&ndvc=1"
+      "url": "https://jireh-4-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8?dpssid=db88557552549d3e011fa335&sid=01a1306409cdf6fa15b326fd&ndvc=1"
     },
     {
       "id": "BuinSomosTodos.cl",
@@ -255,7 +255,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8"
     },
@@ -286,9 +286,9 @@
       "name": "Canal 1 Nuble",
       "group": "Chile",
       "country": "CL",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
+      "status": "unverified",
+      "attempts": 2,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://tls-cl.cdnz.cl/canal21tv/live/playlist.m3u8"
     },
@@ -352,9 +352,9 @@
       "name": "Canal Chilote",
       "group": "Chile",
       "country": "CL",
-      "status": "unverified",
-      "attempts": 2,
-      "uptime": 0.9,
+      "status": "ok",
+      "attempts": 1,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://videostream.chileservidores.com:8081/chiloe2/index.m3u8"
     },
@@ -409,7 +409,7 @@
       "country": "CL",
       "status": "unverified",
       "attempts": 2,
-      "uptime": 0.1,
+      "uptime": 0.09090909090909091,
       "stable": false,
       "url": "https://wifispeed.trapemn.tv:1936/comunales/caracola-tv/chunks.m3u8"
     },
@@ -444,7 +444,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://dai.google.com/linear/hls/pa/event/R6cwOFyHQXaW6-kMcfWYKA/stream/6378befa-d851-47dd-b878-80723f8aeafb:ATL/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/R6cwOFyHQXaW6-kMcfWYKA/stream/6a6a34be-f111-4a38-9f5b-0c004bf4e2d7:TUL/master.m3u8"
     },
     {
       "id": "ChiloeRed25.cl",
@@ -453,7 +453,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.7,
+      "uptime": 0.7272727272727273,
       "stable": false,
       "url": "https://v2.tustreaming.cl/chiloered/index.m3u8"
     },
@@ -475,7 +475,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8"
     },
@@ -574,7 +574,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.7,
+      "uptime": 0.7272727272727273,
       "stable": false,
       "url": "https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8"
     },
@@ -642,7 +642,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://jireh-7-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8?dpssid=678fffabb9ae3096bf14e68c&sid=693f198096d2e2bf116aaef3&ndvc=1"
+      "url": "https://jireh-6-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8?dpssid=e77e25447e4ea6b6aa780984&sid=5619ffc39946bbe2a0bd8193&ndvc=1"
     },
     {
       "id": "ElRadar.cl",
@@ -684,7 +684,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26"
     },
@@ -694,7 +694,7 @@
       "group": "Chile",
       "country": "CL",
       "status": "ok",
-      "attempts": 1,
+      "attempts": 2,
       "uptime": 1.0,
       "stable": true,
       "url": "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26"
@@ -706,7 +706,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26"
     },
@@ -836,10 +836,10 @@
       "name": "ISA TV",
       "group": "Chile",
       "country": "CL",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 0.8,
-      "stable": true,
+      "status": "unverified",
+      "attempts": 2,
+      "uptime": 0.7272727272727273,
+      "stable": false,
       "url": "https://scl.edge.grupoz.cl/isatv/live/playlist.m3u8"
     },
     {
@@ -950,7 +950,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://jireh-4-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8?dpssid=27021db3929489d2c21907ac587f14b0&sid=c5fcdd4d9cc5fbab7cd85380&ndvc=0"
+      "url": "https://jireh-3-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8?dpssid=4334547bd4fd39caad031b42a989437f&sid=7b4b9e58d95a0540df952dd2&ndvc=0"
     },
     {
       "id": "LaNuestra.cl",
@@ -961,7 +961,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8?dpssid=4181491ce73a577b4cc3f1a4&sid=54472acd14bf88a48155c89e&ndvc=1"
+      "url": "https://jireh-9-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8?dpssid=ca2bcf8e69dc21ec99caa540&sid=00468c12823f42817d193fb2&ndvc=1"
     },
     {
       "id": "LaPopularTV.cl",
@@ -1045,9 +1045,9 @@
       "name": "Mas Radio TV",
       "group": "Chile",
       "country": "CL",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
+      "status": "unverified",
+      "attempts": 2,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8"
     },
@@ -1123,7 +1123,7 @@
       "group": "Chile",
       "country": "CL",
       "status": "ok",
-      "attempts": 2,
+      "attempts": 1,
       "uptime": 1.0,
       "stable": true,
       "url": "https://pantera1-100gb-cl-movistar.dps.live/nctv/nctv.smil/playlist.m3u8"
@@ -1236,7 +1236,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/pautatv/pautatv.smil/playlist.m3u8?dpssid=a93efa9706fccf5b3445bc9b&sid=72a5852644425b69da5bef6e&ndvc=1"
+      "url": "https://jireh-5-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/pautatv/pautatv.smil/playlist.m3u8?dpssid=967bb2604953aa2cb2d2be8a&sid=5d17e49bc888a960ade7fdcd&ndvc=1"
     },
     {
       "id": "PichilemuTV.cl",
@@ -1277,10 +1277,10 @@
       "group": "Chile",
       "country": "CL",
       "status": "ok",
-      "attempts": 1,
+      "attempts": 2,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://unlimited1-us.dps.live/pucontv/pucontv.smil/playlist.m3u8"
+      "url": "https://pantera1-100gb-cl-movistar.dps.live/pucontv/pucontv.smil/playlist.m3u8"
     },
     {
       "id": "PuranoticiaTV.cl",
@@ -1298,9 +1298,9 @@
       "name": "RTC Television",
       "group": "Chile",
       "country": "CL",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
+      "status": "unverified",
+      "attempts": 2,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://scl.edge.grupoz.cl/rtcstreaming/live/playlist.m3u8"
     },
@@ -1430,9 +1430,9 @@
       "name": "Radio Frecuencia Uno",
       "group": "Chile",
       "country": "CL",
-      "status": "unverified",
-      "attempts": 2,
-      "uptime": 0.6,
+      "status": "ok",
+      "attempts": 1,
+      "uptime": 0.6363636363636364,
       "stable": false,
       "url": "https://v1.tustreaming.cl/frecuencia1tv/index.m3u8"
     },
@@ -1498,7 +1498,7 @@
       "country": "CL",
       "status": "unverified",
       "attempts": 2,
-      "uptime": 0.6,
+      "uptime": 0.5454545454545454,
       "stable": false,
       "url": "https://tv.arkeo.cl:1936/radiorancagua/radiorancagua/playlist.m3u8"
     },
@@ -1529,9 +1529,9 @@
       "name": "Radio UNIACC",
       "group": "Chile",
       "country": "CL",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
+      "status": "unverified",
+      "attempts": 2,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://scl.edge.grupoz.cl/uniaccastream/live/playlist.m3u8"
     },
@@ -1553,7 +1553,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://videostream.chileservidores.com:8081/universal/index.m3u8"
     },
@@ -1674,7 +1674,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://v4.tustreaming.cl/sannicolastv/index.m3u8"
     },
@@ -1696,7 +1696,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.8,
+      "uptime": 0.8181818181818182,
       "stable": true,
       "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8"
     },
@@ -1753,7 +1753,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8?token=eLfeLwmteFi45POKvxQgPvtXIetfVdA7oa7rw%2FsAEjA%3D"
+      "url": "https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8?token=FEnR45L3gx9xKIce0WAgtTzyyhGNnmlAlCf63mlU3dQ%3D"
     },
     {
       "id": "SuyaiTV.cl",
@@ -1786,7 +1786,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://jireh-9-hls-video-us-isp.dps.live/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?dpssid=69ab9373bbeccc239c1dd33d&sid=a546f069a941aed86c34ee8d&ndvc=1"
+      "url": "https://jireh-3-hls-video-us-isp.dps.live/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?dpssid=c56efbe644ed9907048268c6&sid=b583167a6bef1e7be30dc78e&ndvc=1"
     },
     {
       "id": "TNE.cl",
@@ -1795,7 +1795,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.8,
+      "uptime": 0.8181818181818182,
       "stable": true,
       "url": "https://v2.tustreaming.cl/tnetv/index.m3u8"
     },
@@ -1852,7 +1852,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://jireh-6-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?dpssid=62ddcd8734bdaa223f09f05028a0976e&sid=16e8bdb036b2c405dfe06997&ndvc=0"
+      "url": "https://jireh-4-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?dpssid=f7eb515f1bfac965a5d8f80fe497c548&sid=76c847165752730e8d116e94&ndvc=0"
     },
     {
       "id": "TV5Linares.cl",
@@ -1969,9 +1969,9 @@
       "name": "Televida",
       "group": "Chile",
       "country": "CL",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
+      "status": "unverified",
+      "attempts": 2,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://tls-cl.cdnz.cl/televida/live/playlist.m3u8"
     },
@@ -2037,9 +2037,9 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
-      "url": "https://jireh-3-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/turno/turno.smil/playlist.m3u8?dpssid=2f30cc04f768918a4cf41286&sid=7f4b02c4fcc71dd6167c4fcc&ndvc=1"
+      "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/turno/turno.smil/playlist.m3u8?dpssid=00fc08ca2443ecf18f109726&sid=ae0e38535a0d1b7820fd151e&ndvc=1"
     },
     {
       "id": "ULosLagosTV.cl",
@@ -2147,7 +2147,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://verso.coopcom.cl/live/SHf6GLCpn4hDSpWdzaDzgX0ciU82/index.m3u8"
     },
@@ -2158,7 +2158,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "http://45.170.130.224:8000/play/a025/index.m3u8"
     },
@@ -2202,7 +2202,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "http://45.170.130.224:8000/play/a00x/index.m3u8"
     },
@@ -2257,7 +2257,7 @@
       "country": "US",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.8,
+      "uptime": 0.8181818181818182,
       "stable": true,
       "url": "http://38.250.174.39:8199/play/a01a/index.m3u8"
     },
@@ -2281,7 +2281,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "http://45.184.109.11:80/auth/RI6isVNbPzaW-ji1S154OtyInATOcIsJ6fWWs4iJz4_D12qc-H30qdCSHy3KcJscAk-hgI71WBR4DDw5pRIFwVFHUg8uur1O9kd52ZwiW3100NeQ3OS1h3j8KDLnFmWjafyEPU06qIKPDsNVvdbyx8XY9Ltyn7FastzzS_xPnU0iFj-WYSXeS1U8AEyupw8IFitXDG-a0uv8SymbEv_4omDFWXdVzfSBoqPnQa_pwF63hc0CZeQkKnM4vYhMcEbbSTjfv60CQU6X7oVjUaxB5iTpRfPYp6DkMjkDWaHa6yJvVFGTTEb0JNiDFjMhJ_7lHgEv_yVFj5C4t39LCCCJQhhQgO7ELEmHWEo_gQCWPC5nwzN-MoRLmiB4GUTsCSAk20nhKxMCXQsrAa8W1OfFMcTY5Uj-5qIqlYxEvraG9LjkzqDUoblDyj1VYbL-bIo0lrclfabuwDuUvGl-JPYlGj01vI5MiLD8JI2cpeSK27lO4jqy6h3fgVanse9Tl-OS_bBGeq8eGQlEbUZ4gWG7LTil_ZVd2464ECgNKayO9lm2kDBY7eBy-iK-zLOwr88PyJWDa-zOL7conDFAVj3RZKo6S_1x8ua4sN134cSR2qPjEEGRzZ5clM8JHcHexn3S"
+      "url": "http://45.184.109.11:80/auth/RI6isVNbPzaW-ji1S154OtyInATOcIsJ6fWWs4iJz4_D12qc-H30qdCSHy3KcJscAk-hgI71WBR4DDw5pRIFwVFHUg8uur1O9kd52ZwiW31Q8LMiqT3JsIwUTsBGwnW7ZlclIZH7sMmAoAG5aRwpveQ1B9_SiqEZeG8xC_x-RjUI_x6p9R8i_8GzAzIpwaW3rsLlTO9w5R1RCCJScrETlXSMlfXCSGRCpBcsdgk46UR8R6yAgw5zdd_WBjDK2uAMOkiHDlSGgMqC9EHhmwu8FYtgGucxYb9wjNMyZQzsz1rDRXRwFgc30fg0ybsiqt788GmE0h5ZLOJ4gd5joLVpEcy4ShFO1SFP5EbbaDMofEBLKROY0ToxoaOJr5wK7jm1SEJmJoFZ-lSDSfmEAeAfocb3MyONVipHkq60EKaTYNLjsz_uz9EUryQGYllT0vAJ7MVNSfxxu0izHvhQRmpRIUualpB98neOSoy7OKZejA_b2C8EbenMTqsQFI_GrpvdMhUsUg59uxi48IoLErWJMQLG6lydexW0KUwNqB3QdC5jjotAgGWdLjQWceos4exRrkG6-AucYxHualsXLXjtHz9A86EzlLgMxmSnPlc-IYl0FmgMvJpLu8mm4__-0US_"
     },
     {
       "id": "ESPN8TheOcho.us",
@@ -2334,7 +2334,7 @@
       "country": "CL",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.5,
+      "uptime": 0.5454545454545454,
       "stable": false,
       "url": "https://streaming.onnethn.com/TNT_SPORTS/index.m3u8"
     },
@@ -2345,7 +2345,7 @@
       "country": "AR",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8"
     },
@@ -2424,7 +2424,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "http://45.184.109.11:80/auth/qg9VWUdkWT-PwhsHUoMkOANr00F_91goZ4VSgPpWCHl3lz9LLCzwyzis6V1P2uH7dFX8_y1qd--FzFe4p7-MiNkvS0sI4uFNopBoJOmm1IeHQjvOPtlrIEvTQI9DWwmM16zIuE_t-IjZtm1CTQlGbegz8210AIgiEh0OUHYRLIyczmmrpjfWiLNz8gJ5A2wT7K3wuZqzdpREmGB19ee8LHRUKNMjBb4Z-NyRCbB4Qk6-Ufg8j0Ug_pzobP0pKtnMCnc_pd32YsiJ-2kl_mhwVPN0gLl2-hcaL8FX8u7Iuws-fA7IW-GPZ6Q4LA_jlAsV2CleRjTqt12uKzZ5rYzxuAyCxo77O0SRn_oZQYn2fidDUfyDDUlKYLFn3SUUPK5kQx7C5MHNZcvj0-CzMXJvl1EwsOA9P4QIfnrLSm79_cru9eYs1q4YzpjlecsBc_MGiJMShRzYAX9cW9czhVRz0fvG-tyrm2lPpaaEcIkBZMR3TiLcBdf0s6QDdZz8msGPd-XRVKNcjDpkjLgdbp2bVCdtcR-wp0yOTHeOx2NudjIxG8ygDdPcHvYZvmSD0tJ1TBbXbKBmGqgCVEvBA1JMdzuNrYSV-T581wkldcx8OKpiJef6_15acjoOTpOpbLrO"
+      "url": "http://45.184.109.11:80/auth/qg9VWUdkWT-PwhsHUoMkOANr00F_91goZ4VSgPpWCHl3lz9LLCzwyzis6V1P2uH7dFX8_y1qd--FzFe4p7-MiNkvS0sI4uFNopBoJOmm1IfAYS-s-Fe2kTIfZjRUcVRpNqaxjd3Ai2tJSCKK_LEP3pY0o-qOdRxx-kVFo8Ssx7Gu2nQDo34kpVECyw-mYB3ljlyKE1rLB3H4vL83mWuizEFmhmETVON1MTt2AQsqDt9Qs45F1vV1vAL6zwIN1LcsXm5a0XvtvCa4nMuqzQoGLp06mliz_xavnxpzyWUSz6HBYnRZX_iW42L3AZB_j2g3XcUyouUc1Dvm-K2aOMCs-QFYoD0oLNedDb76Br8HXb1PDt4cXQUg9OUyrHcQtjfXdvitfz0d6yFPYQQQct4b3TzzNgurBNfkJPxH4Amb1-fLfbthzHEayF9RdclKrvnmca9wxRTIcyx2pAg6gZeiWQhvJw9nR0awKFo_wNo-wkVMwFSTgC8sHwR_3yFl4PR4nObVo7Nps4iJDq0I17BmXQtQA3gylkHhpxFPBvV0vHZzDtxZqp-Hl-f8BgFpccIVEmGtbgftBgFgdlFadkcSELTBdej-JBMkVHFK3r3naxQ8M8eaDmVBBeBnHZAlI99H"
     },
     {
       "id": "ADN40.mx",
@@ -2435,7 +2435,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://us-b4-p-e-ml19.cdn.mdstrm.com/live-stream-gdai/60b578b060947317de7b57ac/linear/hls/pa/event/ajJQI39aQd69Omr0hRZw9Q/stream/10fc1e7e-8c40-4b3b-b2d3-2c50dceece63:MRN2/master.m3u8?aid=5fea0f3673148d5d52cf6a76&adInsertionGoogleStreamId=10fc1e7e-8c40-4b3b-b2d3-2c50dceece63%3AMRN2&pid=VcxpcMflJotWqALoi0OOGKbihmGm0Pt1&sid=XsrenRS90bD7tFQ6CJ8KfLOSRMIMEwnW&uid=JnGsZoZ31XtSlwo4KktuWdNCWeZEyvfJ&es=us-b4-p-e-ml19.cdn.mdstrm.com&ote=1798810945407&ot=ErX_H6P4grtIfer1N4Oosg&proto=https&pz=us&access_token=CpnHWCNUDUWK6W9CLMWsgL4gCHAcnKwSRH1gWdeMRnrSQ3K3F4XgsazXAqwQBgf1tcG7Cp29VUd"
+      "url": "https://us-b4-p-e-nq15.cdn.mdstrm.com/live-stream-gdai/60b578b060947317de7b57ac/linear/hls/pa/event/ajJQI39aQd69Omr0hRZw9Q/stream/ba63b8ab-3234-47e1-9e9b-f84b66721824:ATL/master.m3u8?aid=5fea0f3673148d5d52cf6a76&adInsertionGoogleStreamId=ba63b8ab-3234-47e1-9e9b-f84b66721824%3AATL&pid=VaHAv7GZHs9OBKn3AUrDGTUQIGHYcLMH&sid=qa13ID31pkHlXNzgoJUqknaIAwAk5lsc&uid=PBEXgtAUPcXZFBtF7m8yc78IfQSoKXEW&es=us-b4-p-e-nq15.cdn.mdstrm.com&ote=1798899266590&ot=8VRXl_2Gqj7JE5MU7Ain-Q&proto=https&pz=us&access_token=OirXmr8LTxdWa9aoFOs2AeFQTmMpemDsqqOeXZZUMmNNUcNUKszBaZnbGkU6ObhyMSF4ugSVfSU"
     },
     {
       "id": "AMXNoticias.mx",
@@ -2526,17 +2526,6 @@
       "url": "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8"
     },
     {
-      "id": "AlternaTV.ar",
-      "name": "AlternaTV",
-      "group": "Descubiertos",
-      "country": "AR",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://tv.alterna.ar/live.m3u8"
-    },
-    {
       "id": "AratuOn.br",
       "name": "Aratu On",
       "group": "Descubiertos",
@@ -2600,7 +2589,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/666c9c60a7efd40008f552f0/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI4OTg3Mjk1Yi0wNGUyLTExZjItOGE3Ny0zZTQ0NWQ4OWIyOGYiLCJjbGllbnRJUCI6IjE3Ny4xOTIuMjU1LjM4IiwiY2l0eSI6IlJpbyBEZSBKYW5laXJvIiwicG9zdGFsQ29kZSI6IjIxNTQ1LTI3MCIsImNvdW50cnkiOiJCUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiQlIiLCJkZXZpY2VMYXQiOi0yMi44NDAwMDAxNTI1ODc4OSwiZGV2aWNlTG9uIjotNDMuMzQwMDAwMTUyNTg3ODksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiJiNWNmZTE0Mi01NmQxLTQyNGMtYmJkMy02NGQ4ZDEwYjBmMGMiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9TYW9fUGF1bG8iLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiYjVjZmUxNDItNTZkMS00MjRjLWJiZDMtNjRkOGQxMGIwZjBjIiwiZndWY0lEMkNvcHBhIjoiYjVjZmUxNDItNTZkMS00MjRjLWJiZDMtNjRkOGQxMGIwZjBjIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiJiNWNmZTE0Mi01NmQxLTQyNGMtYmJkMy02NGQ4ZDEwYjBmMGMiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDIzLDEwMDAwLDEwMDA5LDEwMDE0LDEwMDE1LDEwMDIyLDEwMDEzLDEwMDE2LDEwMDIwLDEwMDIxIn19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4Njk4MTQxODM2LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6QlI6WWpWalptVXhOREl0TlRaa01TMDBNalJqTFdKaVpETXROalJrT0dReE1HSXdaakJqIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODc4NDU0MSwiaWF0IjoxNzk4Njk4MTQxLCJqdGkiOiJjN2ZkMGMxMy00YzZhLTQ1Y2ItOGNmYy1jNDE5NDc3NmM3ZDEifQ.hq2Q3P0aXtwfnBfzMujIVWK-zp2tEq9b-k6o-hoIqBs&includeExtendedEvents=true"
+      "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/666c9c60a7efd40008f552f0/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjEyM2YzNzMxLTExMGMtNGViYS05Y2I0LTFhZTY0NWExNTAxZiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJkYjYxMWUzMC0wNTljLTExZjItOWI4NS1mZTdmN2NmMWM5OWMiLCJjbGllbnRJUCI6IjE3Ny4xOTIuMjU1LjM4IiwiY2l0eSI6IlJpbyBEZSBKYW5laXJvIiwicG9zdGFsQ29kZSI6IjIxNTQ1LTI3MCIsImNvdW50cnkiOiJCUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiQlIiLCJkZXZpY2VMYXQiOi0yMi44NDAwMDAxNTI1ODc4OSwiZGV2aWNlTG9uIjotNDMuMzQwMDAwMTUyNTg3ODksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiI0NTk2OGExYS1hOWFjLTRjNDEtOTIzNi0xNzg0ZjUzNmRjNTUiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9TYW9fUGF1bG8iLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiNDU5NjhhMWEtYTlhYy00YzQxLTkyMzYtMTc4NGY1MzZkYzU1IiwiZndWY0lEMkNvcHBhIjoiNDU5NjhhMWEtYTlhYy00YzQxLTkyMzYtMTc4NGY1MzZkYzU1IiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiI0NTk2OGExYS1hOWFjLTRjNDEtOTIzNi0xNzg0ZjUzNmRjNTUiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDE0LDEwMDIzLDEwMDA5LDEwMDEzLDEwMDE2LDEwMDE1LDEwMDIwLDEwMDIxLDEwMDIyIn19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4Nzc4MTY1NTUxLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6QlI6TkRVNU5qaGhNV0V0WVRsaFl5MDBZelF4TFRreU16WXRNVGM0TkdZMU16WmtZelUxIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODg2NDU2NSwiaWF0IjoxNzk4Nzc4MTY1LCJqdGkiOiI3YjczYzgxNy0yNGM1LTQyMjUtYWFmOC03NGZmM2NmMmMzMjQifQ.Uuu1jAjm7FdYX5jdwfypUX0wbOrFxBuS5eLtrGGf1-o&includeExtendedEvents=true"
     },
     {
       "id": "BTATV.ve",
@@ -2839,7 +2828,7 @@
       "group": "Descubiertos",
       "country": "CU",
       "status": "ok",
-      "attempts": 1,
+      "attempts": 2,
       "uptime": 1.0,
       "stable": true,
       "url": "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8"
@@ -2920,17 +2909,6 @@
       "uptime": 1.0,
       "stable": true,
       "url": "https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8"
-    },
-    {
-      "id": "CatamarcaTV.ar",
-      "name": "Catamarca TV",
-      "group": "Descubiertos",
-      "country": "AR",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR="
     },
     {
       "id": "ChamameTV.ar",
@@ -3084,7 +3062,7 @@
       "attempts": 2,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://sistemastr.tropicalmoonmedia.com:443/auth/WXEqEWcEHiSrqGnKu7A8b2XiR2spdWxHW7_MRo--Bi2c_ymqMy5jfKpGgrvS0TYG7snAOP6q64CFFgGTvbOYobbc8GaZuf-AzA7aGtvoHmCm8vfrTgzIGu_uLIornFm6yH-ZpcPgR1QoZ6lGp54WkGUWqUWTycxyfsNFtPm5VQCXsssrvou6FzAeQ2KgD-aPCFdKMpFZrn9QQmoD5F1Rf9tDuMBbS8XC4AqRDyKPBOrf7KIDeHgkI6GJUKaV50O0SxDHRl6k2XtE6GpdlVCz-iVeqptvc_wNKb6drDSTycQC9ihB1V1yc8PY6gyaua082tLrkq8e-6JYXhr2tkk-LQhZFXAOIoSUMU5bs32RI093J6RJrMjy2YjUIP0TbYdmJsKJcgi0R67dYmymDK8uLLKvZsGsmZkUhs5azYxJzYS9obMedowakDp3AspnrVf39t0VECdlQ4Ge9DLh3JmKH_8XT-Va4m6_3Sho1bh3RZTr1M1Arf8v48Up2ZCOdt3JsviSOqNj1ha9ogufLpfI7D9ekrXIqahM6wkULbx9c075tPFtu6rsWPjOeqVY6nYKMoe2sxZFTsh33l0MlcJEpNSG7_c_Jgevm-mVtMAsVL8y52uGaNEV4IOjW3OxtIWP"
+      "url": "https://sistemastr.tropicalmoonmedia.com:443/auth/WXEqEWcEHiSrqGnKu7A8b2XiR2spdWxHW7_MRo--Bi2c_ymqMy5jfKpGgrvS0TYG7snAOP6q64CFFgGTvbOYobbc8GaZuf-AzA7aGtvoHmC3QZS8QSZnTskjc9PW3CWm1lszHiV8d_PEtZnPMxek8Q45YIK5_ATYtLKs6NezrQFbohid9KIlXd8pTjPeszvgunMHqS2PM4Kq1lsRPdMSZJiKcLFdqTww56nXrkNVJVw4eYrBIP7X2NXaO6h2km-TFhlZ0DXTwFGxUqgl1pnOPQ9AzaEcW9VGBKxYM5CrsRG0DvRjTJIJYzVnmIC7Y99_UPHOZ2tyCma279YOBtrz4t2IY6gtZC8EQ4F47vUvZnO8tAewshexAIBm4J8jtCBeLXXagNuIBYPj7OLWmDlebG6x3qV3MiF5uGWF5XIVZGGGuwJ5CVRouJQbw6StGxXvjhZrmuf0kMvA_wfJ17S6oCFrvUiNLfj08UZtwh1nmYLE-ddAUI8BXHek6A4WgFbX2Yeq-jaWMjVO8f0uI_q-guw8QQzNB9ds3N5vey1cFFe7LVYLJ2-J9_-3vLMEyX_VjtmSFx-3TewTIjqe6IIzI6Mjk5MNMd9XqZXwfRUCREM"
     },
     {
       "id": "CosmosTv.ar",
@@ -3151,6 +3129,17 @@
       "uptime": 1.0,
       "stable": true,
       "url": "https://s.emisoras.tv:8081/diostevekids/index.m3u8"
+    },
+    {
+      "id": "DismarRadioTV.py",
+      "name": "Dismar Radio TV",
+      "group": "Descubiertos",
+      "country": "PY",
+      "status": "ok",
+      "attempts": 1,
+      "uptime": 1.0,
+      "stable": true,
+      "url": "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8"
     },
     {
       "id": "EcotelTV.ec",
@@ -3307,15 +3296,15 @@
       "url": "http://186.33.57.100:8000/play/a179/index.m3u8"
     },
     {
-      "id": "FarraPlay.py",
-      "name": "Farra Play",
+      "id": "FabulosaEstereo1005FM.pa",
+      "name": "Fabulosa Estereo 100.5 FM",
       "group": "Descubiertos",
-      "country": "PY",
+      "country": "PA",
       "status": "ok",
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://stream.farra.com.py/live/farra_low.m3u8"
+      "url": "https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8"
     },
     {
       "id": "Filmex.mx",
@@ -3359,7 +3348,7 @@
       "attempts": 2,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://us-b4-p-e-nq15.cdn.mdstrm.com/live-stream-gdai/69f8df22a762c9b1ab3eabca/linear/hls/pa/event/zaC-Xw1HSNyYf9MY-TuOAQ/stream/6c11e0c1-66db-408e-976a-a2931f563900:MRN2/master.m3u8?aid=69f3a01bf740b9c0187c9be1&adInsertionGoogleStreamId=6c11e0c1-66db-408e-976a-a2931f563900%3AMRN2&pid=4KlDMSRAsTJHpMvmcJTlaZ11qq5pC4jM&sid=Bdt4Wwu2iLhXd91ollIVJhqgZIrfS5WH&uid=FSuSvWizoQbpG43weEhssto6NxnETrTl&es=us-b4-p-e-nq15.cdn.mdstrm.com&ote=1798810947270&ot=VjDBmuanCuMzb8aWJyF0Xw&proto=https&pz=us&access_token=emotO7Ry7XesB4g7seqvaRLPbKdQnGDIICtRaEHc5Asy2VzfRUJPHOINP5gYbvKndh9u8QRqdM5"
+      "url": "https://us-b4-p-e-mg17.cdn.mdstrm.com/live-stream-gdai/69f8df22a762c9b1ab3eabca/linear/hls/pa/event/zaC-Xw1HSNyYf9MY-TuOAQ/stream/fdd759bc-0ce5-433b-a569-0a7d448d8d93:MRN2/master.m3u8?aid=69f3a01bf740b9c0187c9be1&adInsertionGoogleStreamId=fdd759bc-0ce5-433b-a569-0a7d448d8d93%3AMRN2&pid=ly1sV0VChEtHqmwdklnr7mVJxu6bEeTL&sid=f889NnazWU5d4YYTNDjw7RgoqNzOLFjU&uid=Hsam0CIMTmD8p9ujOqGPBsRMBvqnRGUD&es=us-b4-p-e-mg17.cdn.mdstrm.com&ote=1798899268289&ot=3PS30VTfB2G26iRPVnbfAQ&proto=https&pz=us&access_token=ZuPGKr6QiCDSaj0m8pjfqD09ZcKKUFQEsnWImlLUx6tExfkGvT5K2ciKmPcMMW9boER85zyCXTh"
     },
     {
       "id": "HCH.hn",
@@ -3491,7 +3480,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/6317ba014d4d040007227f72/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI4OTU5NWRiMS0wNGUyLTExZjItYTZkZC00NjdhMTYyMGNiOWMiLCJjbGllbnRJUCI6IjE3Ny4xOTIuMjU1LjM4IiwiY2l0eSI6IlJpbyBEZSBKYW5laXJvIiwicG9zdGFsQ29kZSI6IjIxNTQ1LTI3MCIsImNvdW50cnkiOiJCUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiQlIiLCJkZXZpY2VMYXQiOi0yMi44NDAwMDAxNTI1ODc4OSwiZGV2aWNlTG9uIjotNDMuMzQwMDAwMTUyNTg3ODksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiI3MzEwMDMwOS04ZTJkLTQ4MDItYjBmMi1kODRjZThhYmZmZTYiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9TYW9fUGF1bG8iLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiNzMxMDAzMDktOGUyZC00ODAyLWIwZjItZDg0Y2U4YWJmZmU2IiwiZndWY0lEMkNvcHBhIjoiNzMxMDAzMDktOGUyZC00ODAyLWIwZjItZDg0Y2U4YWJmZmU2IiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiI3MzEwMDMwOS04ZTJkLTQ4MDItYjBmMi1kODRjZThhYmZmZTYiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDA5LDEwMDEzLDEwMDE2LDEwMDIyLDEwMDIzLDEwMDAwLDEwMDE0LDEwMDE1LDEwMDIwLDEwMDIxIn19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4Njk4MTQxNTM2LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6QlI6TnpNeE1EQXpNRGt0T0dVeVpDMDBPREF5TFdJd1pqSXRaRGcwWTJVNFlXSm1abVUyIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODc4NDU0MSwiaWF0IjoxNzk4Njk4MTQxLCJqdGkiOiI3NjU2ZjEyNi1jYzA4LTRlYWUtODcwMy05MzVhZTcwMDMyMzgifQ.BFs8GxcHXtUDGrz-LhoSgO3gfO03vxG1ED-rgVtv624&includeExtendedEvents=true"
+      "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/6317ba014d4d040007227f72/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjEyM2YzNzMxLTExMGMtNGViYS05Y2I0LTFhZTY0NWExNTAxZiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiIyZDMzZTQwOS0wNWNkLTExZjItOGE3Ny0zZTQ0NWQ4OWIyOGYiLCJjbGllbnRJUCI6IjE3Ny4xOTIuMjU1LjM4IiwiY2l0eSI6IlJpbyBEZSBKYW5laXJvIiwicG9zdGFsQ29kZSI6IjIxNTQ1LTI3MCIsImNvdW50cnkiOiJCUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiQlIiLCJkZXZpY2VMYXQiOi0yMi44NDAwMDAxNTI1ODc4OSwiZGV2aWNlTG9uIjotNDMuMzQwMDAwMTUyNTg3ODksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiIzMGYwYTA4ZC03NTU5LTQ5NTYtODgwOS1iMTFjZWE3Yzk3MTAiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9TYW9fUGF1bG8iLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiMzBmMGEwOGQtNzU1OS00OTU2LTg4MDktYjExY2VhN2M5NzEwIiwiZndWY0lEMkNvcHBhIjoiMzBmMGEwOGQtNzU1OS00OTU2LTg4MDktYjExY2VhN2M5NzEwIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiIzMGYwYTA4ZC03NTU5LTQ5NTYtODgwOS1iMTFjZWE3Yzk3MTAiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5LDEwMDEzLDEwMDIwLDEwMDIxLDEwMDE0LDEwMDE2LDEwMDE1LDEwMDIyLDEwMDIzIn19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4Nzk4OTE4NjcxLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6QlI6TXpCbU1HRXdPR1F0TnpVMU9TMDBPVFUyTFRnNE1Ea3RZakV4WTJWaE4yTTVOekV3IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODg4NTMxOCwiaWF0IjoxNzk4Nzk4OTE4LCJqdGkiOiI3YmVmOTAxZS03ZDBlLTRkMjktYmFkZC1mYjYzODNjZjk1NWYifQ.PCXfKzfO0reMryb3igNjes9O1C3ybz1L8vAS71Bi-HQ&includeExtendedEvents=true"
     },
     {
       "id": "KandelaTV.ve",
@@ -3503,17 +3492,6 @@
       "uptime": 1.0,
       "stable": true,
       "url": "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8"
-    },
-    {
-      "id": "Karibena.pe",
-      "name": "Karibena",
-      "group": "Descubiertos",
-      "country": "PE",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8"
     },
     {
       "id": "KpopTVPlay.br",
@@ -3667,7 +3645,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://jireh-5-hls-video-us-isp.dps.live/hls-video/plus226/latina2/latina2.smil/playlist.m3u8?dpssid=8f5ea8a28feed370f15279c9&sid=0907405fcfb3c7120066cf0f&ndvc=1"
+      "url": "https://jireh-6-hls-video-us-isp.dps.live/hls-video/plus226/latina2/latina2.smil/playlist.m3u8?dpssid=e65cc19e95ee6b7490cea4f9&sid=c95d82befd336fb0d77f99e8&ndvc=1"
     },
     {
       "id": "LatinaNoticias247.pe",
@@ -3678,7 +3656,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://dai.google.com/linear/hls/pa/event/oYQGDqEGTmGdHE_fz9oLlg/stream/4644df5a-a79c-4d15-9be0-11b8eaa3dc6a:MRN2/master.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/oYQGDqEGTmGdHE_fz9oLlg/stream/54f29982-aa36-4933-8308-2862a553c013:TUL/master.m3u8"
     },
     {
       "id": "LencaTV.hn",
@@ -3690,6 +3668,17 @@
       "uptime": 1.0,
       "stable": true,
       "url": "https://lencatelevision.com/hls/stream.m3u8"
+    },
+    {
+      "id": "LinierosTV.do",
+      "name": "Linieros TV",
+      "group": "Descubiertos",
+      "country": "DO",
+      "status": "ok",
+      "attempts": 1,
+      "uptime": 1.0,
+      "stable": true,
+      "url": "https://soportedvb.click:3017/live/linierostvlive.m3u8"
     },
     {
       "id": "LoboTV.mx",
@@ -3708,7 +3697,7 @@
       "group": "Descubiertos",
       "country": "PY",
       "status": "ok",
-      "attempts": 1,
+      "attempts": 2,
       "uptime": 1.0,
       "stable": true,
       "url": "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8"
@@ -3766,7 +3755,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8?token=PYW1A3heLj6bd7FBNfbpna6%2BNB%2FvLuJEVfnFWYm445w%3D"
+      "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8?token=MMsk6cHxSfGGuiK%2BvaNlXxoDwOTNKSqCvGnxsbScM98%3D"
     },
     {
       "id": "Mas23TV.pa",
@@ -3931,7 +3920,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/652e922db4b047000825f975/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJiNzk4MzY0Mi0wNGZiLTExZjItODI3Zi1iZTkzM2MyZWE1ODMiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiQ2hpaHVhaHVhIiwicG9zdGFsQ29kZSI6IjMxMjE1IiwiY291bnRyeSI6Ik1YIiwiZG1hIjowLCJhY3RpdmVSZWdpb24iOiJWRSIsImRldmljZUxhdCI6MjguNjI5OTk5MTYwNzY2NiwiZGV2aWNlTG9uIjotMTA2LjExMDAwMDYxMDM1MTU2LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiMjMyNDA2MmItYzM1Ni00OGFmLWI4YTUtYTIyNDIwM2RkZGRmIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvQ2hpaHVhaHVhIiwic2VydmVyU2lkZUFkcyI6ZmFsc2UsImUyZUJlYWNvbnMiOmZhbHNlLCJmZWF0dXJlcyI6eyJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjIzMjQwNjJiLWMzNTYtNDhhZi1iOGE1LWEyMjQyMDNkZGRkZiIsImZ3VmNJRDJDb3BwYSI6IjIzMjQwNjJiLWMzNTYtNDhhZi1iOGE1LWEyMjQyMDNkZGRkZiIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiMjMyNDA2MmItYzM1Ni00OGFmLWI4YTUtYTIyNDIwM2RkZGRmIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSIsIl9md18zUF9VSUQiOiJJREw6QWxNWl9pSnlpbFlHWkJYbXp2U0hTYWxTZWJKQVJfenpObm5iZGJiZlAxQWlKQ3MyczFpdUxOQXRUMDBMbWRZdklCRVFRQVJpYmJjeV81T2hweFZBSTJtUnlwM0g4NFZ1cWFwRTdHVjZtYmZxZk1aTE9ESWlvR2I5X0lZSnZlQjhDSVJMV0kzODAwUTJ0VW9IdmxNRXIxV1ZXeWZHdXFUNFBnamFhRjZMVW9sUnVVakxjdVNJekI3Y3BhY2hMZC1PVGFjWTJuTUtXTkt4c0JMN1ZkUS0tYTFhb2l6X1ZHVGlvMW9xUlgtRGprZlhDM2ZTTVNKV3ZqYkZPeTdTa3RLY2hncDREOFZRRi1VUHVRbzNSWkdXNVpxTTQ5eGV2Vi1Md21INmZ4X3VwSzFITTVrZFF2MTI3azVPLXNkUjBXTTJXeE9uQXYyTWpETVZpWE9wTExCMy0yWjBFaGlxY2djUnRaRmtZU25uVFEiLCJmbXNfcnVsZWlkIjoiMTAwMTYsMTAwMTUsMTAwMjEsMTAwMjIsMTAwMjMsMTAwMDAsMTAwMDksMTAwMTQsMTAwMjAsMTAwMTMifX0sInNlc3Npb25TdGFydFRpbWUiOjE3OTg3MDg5NTY1NDEsImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpWRTpNak15TkRBMk1tSXRZek0xTmkwME9HRm1MV0k0WVRVdFlUSXlOREl3TTJSa1pHUm0iLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzk4Nzk1MzU2LCJpYXQiOjE3OTg3MDg5NTYsImp0aSI6ImRiODlhMDk5LWJkMzEtNDBjYS05MWU3LTJlMDQxNTg4NDcxMCJ9.eHVJkOzSWAc7j7R7lIAesVVog1LyMpj3JdM9IBMH0SY&includeExtendedEvents=true"
+      "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/652e922db4b047000825f975/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjEyM2YzNzMxLTExMGMtNGViYS05Y2I0LTFhZTY0NWExNTAxZiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI0MjA0NzFhNC0wNWNkLTExZjItOGFjOS1lNmVjZjgzMzZlNGYiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiQ2hpaHVhaHVhIiwicG9zdGFsQ29kZSI6IjMxMjE1IiwiY291bnRyeSI6Ik1YIiwiZG1hIjowLCJhY3RpdmVSZWdpb24iOiJWRSIsImRldmljZUxhdCI6MjguNjI5OTk5MTYwNzY2NiwiZGV2aWNlTG9uIjotMTA2LjExMDAwMDYxMDM1MTU2LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiMDZkYmFhMmYtZDVmNC00Y2M3LTkyZGMtMmU5NGQ2NDc2NjEwIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvQ2hpaHVhaHVhIiwic2VydmVyU2lkZUFkcyI6ZmFsc2UsImUyZUJlYWNvbnMiOmZhbHNlLCJmZWF0dXJlcyI6eyJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjA2ZGJhYTJmLWQ1ZjQtNGNjNy05MmRjLTJlOTRkNjQ3NjYxMCIsImZ3VmNJRDJDb3BwYSI6IjA2ZGJhYTJmLWQ1ZjQtNGNjNy05MmRjLTJlOTRkNjQ3NjYxMCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiMDZkYmFhMmYtZDVmNC00Y2M3LTkyZGMtMmU5NGQ2NDc2NjEwIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSIsIl9md18zUF9VSUQiOiJJREw6QWxNWl9pSnlpbFlHWkJYbXp2U0hTYWxTZWJKQVJfenpObm5iZGJiZlAxQWlKQ3MyczFpdUxOQXRUMDBMbWRZdklCRVFRQVJpYmJjeV81T2hweFZBSTJtUnlwM0g4NFZ1cWFwRTdHVjZtYmZxZk1aTE9ESWlvR2I5X0lZSnZlQjhDSVJMV0kzODAwUTJ0VW9IdmxNRXIxV1ZXeWZHdXFUNFBnamFhRjZMVW9sUnVVakxjdVNJekI3Y3BhY2hMZC1PVGFjWTJuTUtXTkt4c0JMN1ZkUS0tYTFhb2l6X1ZHVGlvMW9xUlgtRGprZlhDM2ZTTVNKV3ZqYkZPeTdTa3RLY2hncDREOFZRRi1VUHVRbzNSWkdXNVpxTTQ5eGV2Vi1Md21INmZ4X3VwSzFITTVrZFF2MTI3azVPLXNkUjBXTTJXeE9uQXYyTWpETVZpWE9wTExCMy0yWjBFaGlxY2djUnRaRmtZU25uVFEiLCJmbXNfcnVsZWlkIjoiMTAwMTUsMTAwMjEsMTAwMjMsMTAwMDAsMTAwMDksMTAwMTMsMTAwMjAsMTAwMjIsMTAwMTQsMTAwMTYifX0sInNlc3Npb25TdGFydFRpbWUiOjE3OTg3OTg5NTM1OTIsImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpWRTpNRFprWW1GaE1tWXRaRFZtTkMwMFkyTTNMVGt5WkdNdE1tVTVOR1EyTkRjMk5qRXciLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzk4ODg1MzUzLCJpYXQiOjE3OTg3OTg5NTMsImp0aSI6Ijk2NDg1NTBmLWQ0YTEtNDNiZS1hNTM4LTRmZTMzZjM2OGIwMyJ9.aXG78tPRtovUvGYnVaUW1qnTQyC3lKjS0eZtu4V4PMI&includeExtendedEvents=true"
     },
     {
       "id": "Millenium109FM.pe",
@@ -3964,7 +3953,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://h.jcp.live.opencaster.com/play_src/index.m3u8?token=ToupwSQ8bIaOFBf2KoCL%2F3SXuRcuLc9a76K2MeGbG%2BE%3D"
+      "url": "https://h.jcp.live.opencaster.com/play_src/index.m3u8?token=jq%2BosN0kuQ1%2Bhdvzgiq02M8O7ojEbvsflmJEGiI4aRs%3D"
     },
     {
       "id": "MontonesTV.do",
@@ -4129,7 +4118,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/67d9b0ebc290c9499046e88f/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJiN2I2NjM0MC0wNGZiLTExZjItOGQzZi01ZTQyZTUwMGRiOTMiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiQ2hpaHVhaHVhIiwicG9zdGFsQ29kZSI6IjMxMjE1IiwiY291bnRyeSI6Ik1YIiwiZG1hIjowLCJhY3RpdmVSZWdpb24iOiJWRSIsImRldmljZUxhdCI6MjguNjI5OTk5MTYwNzY2NiwiZGV2aWNlTG9uIjotMTA2LjExMDAwMDYxMDM1MTU2LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiOGEyMTFmNTktOGYxNi00OTU0LWFjYjQtMjg1M2Q5OTQzMjI4IiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvQ2hpaHVhaHVhIiwic2VydmVyU2lkZUFkcyI6ZmFsc2UsImUyZUJlYWNvbnMiOmZhbHNlLCJmZWF0dXJlcyI6eyJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjhhMjExZjU5LThmMTYtNDk1NC1hY2I0LTI4NTNkOTk0MzIyOCIsImZ3VmNJRDJDb3BwYSI6IjhhMjExZjU5LThmMTYtNDk1NC1hY2I0LTI4NTNkOTk0MzIyOCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiOGEyMTFmNTktOGYxNi00OTU0LWFjYjQtMjg1M2Q5OTQzMjI4IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSIsIl9md18zUF9VSUQiOiJJREw6QWxNWl9pSnlpbFlHWkJYbXp2U0hTYWxTZWJKQVJfenpObm5iZGJiZlAxQWlKQ3MyczFpdUxOQXRUMDBMbWRZdklCRVFRQVJpYmJjeV81T2hweFZBSTJtUnlwM0g4NFZ1cWFwRTdHVjZtYmZxZk1aTE9ESWlvR2I5X0lZSnZlQjhDSVJMV0kzODAwUTJ0VW9IdmxNRXIxV1ZXeWZHdXFUNFBnamFhRjZMVW9sUnVVakxjdVNJekI3Y3BhY2hMZC1PVGFjWTJuTUtXTkt4c0JMN1ZkUS0tYTFhb2l6X1ZHVGlvMW9xUlgtRGprZlhDM2ZTTVNKV3ZqYkZPeTdTa3RLY2hncDREOFZRRi1VUHVRbzNSWkdXNVpxTTQ5eGV2Vi1Md21INmZ4X3VwSzFITTVrZFF2MTI3azVPLXNkUjBXTTJXeE9uQXYyTWpETVZpWE9wTExCMy0yWjBFaGlxY2djUnRaRmtZU25uVFEiLCJmbXNfcnVsZWlkIjoiMTAwMDksMTAwMTMsMTAwMTQsMTAwMTYsMTAwMTUsMTAwMjAsMTAwMjEsMTAwMjIsMTAwMDAsMTAwMjMifX0sInNlc3Npb25TdGFydFRpbWUiOjE3OTg3MDg5NTY3MzksImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpWRTpPR0V5TVRGbU5Ua3RPR1l4TmkwME9UVTBMV0ZqWWpRdE1qZzFNMlE1T1RRek1qSTQiLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzk4Nzk1MzU2LCJpYXQiOjE3OTg3MDg5NTYsImp0aSI6IjE5YjRiNWY3LTM4MjMtNDJiNy04NGMyLWFmMzI1MGMwOGUyYyJ9.XqopCM8Zf9qLWlUxq9m0ggp8vS67lSiQ_VqkIwumHxA&includeExtendedEvents=true"
+      "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/67d9b0ebc290c9499046e88f/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjEyM2YzNzMxLTExMGMtNGViYS05Y2I0LTFhZTY0NWExNTAxZiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiIwOGFiOGNmMi0wNWI1LTExZjItYmJiZi0yYTI0Yzg4NTgxMjAiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiQ2hpaHVhaHVhIiwicG9zdGFsQ29kZSI6IjMxMjE1IiwiY291bnRyeSI6Ik1YIiwiZG1hIjowLCJhY3RpdmVSZWdpb24iOiJWRSIsImRldmljZUxhdCI6MjguNjI5OTk5MTYwNzY2NiwiZGV2aWNlTG9uIjotMTA2LjExMDAwMDYxMDM1MTU2LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiMzRjMjdmNmEtMmJlNy00MTlmLWIwNWItZGY0YTc0NGVkZjlkIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvQ2hpaHVhaHVhIiwic2VydmVyU2lkZUFkcyI6ZmFsc2UsImUyZUJlYWNvbnMiOmZhbHNlLCJmZWF0dXJlcyI6eyJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjM0YzI3ZjZhLTJiZTctNDE5Zi1iMDViLWRmNGE3NDRlZGY5ZCIsImZ3VmNJRDJDb3BwYSI6IjM0YzI3ZjZhLTJiZTctNDE5Zi1iMDViLWRmNGE3NDRlZGY5ZCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiMzRjMjdmNmEtMmJlNy00MTlmLWIwNWItZGY0YTc0NGVkZjlkIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSIsIl9md18zUF9VSUQiOiJJREw6QWxNWl9pSnlpbFlHWkJYbXp2U0hTYWxTZWJKQVJfenpObm5iZGJiZlAxQWlKQ3MyczFpdUxOQXRUMDBMbWRZdklCRVFRQVJpYmJjeV81T2hweFZBSTJtUnlwM0g4NFZ1cWFwRTdHVjZtYmZxZk1aTE9ESWlvR2I5X0lZSnZlQjhDSVJMV0kzODAwUTJ0VW9IdmxNRXIxV1ZXeWZHdXFUNFBnamFhRjZMVW9sUnVVakxjdVNJekI3Y3BhY2hMZC1PVGFjWTJuTUtXTkt4c0JMN1ZkUS0tYTFhb2l6X1ZHVGlvMW9xUlgtRGprZlhDM2ZTTVNKV3ZqYkZPeTdTa3RLY2hncDREOFZRRi1VUHVRbzNSWkdXNVpxTTQ5eGV2Vi1Md21INmZ4X3VwSzFITTVrZFF2MTI3azVPLXNkUjBXTTJXeE9uQXYyTWpETVZpWE9wTExCMy0yWjBFaGlxY2djUnRaRmtZU25uVFEiLCJmbXNfcnVsZWlkIjoiMTAwMjEsMTAwMTMsMTAwMTYsMTAwMjAsMTAwMjIsMTAwMjMsMTAwMDAsMTAwMDksMTAwMTQsMTAwMTUifX0sInNlc3Npb25TdGFydFRpbWUiOjE3OTg3ODg1NDk0NTgsImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpWRTpNelJqTWpkbU5tRXRNbUpsTnkwME1UbG1MV0l3TldJdFpHWTBZVGMwTkdWa1pqbGsiLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzk4ODc0OTQ5LCJpYXQiOjE3OTg3ODg1NDksImp0aSI6IjY0ZDc3N2JiLWRmNzItNGFiZi1iNDg4LWU1NmE0NTQ4NzA4ZiJ9.sig9gTXkGFHSxdEAOvanI__2lUFgdmfvPYHStXaTvP8&includeExtendedEvents=true"
     },
     {
       "id": "Noticiero90Minutos.co",
@@ -4228,7 +4217,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://sistemastr.tropicalmoonmedia.com:443/auth/JGMzxPjswnPbEpJVZ70zWeL-7laFW0zlvfbiuu28hbJzqZtanPuiTK0-piwdKys_whbah3l7BA6Vv5-5u2hyVd0rUt7z8ThzotlUdk0d_ENYMctKg1boCTRoqTmgptfH-RiwkkIRha6OqBUn5hzBOACdARz80mWfIxPyRsQ9y_Ei90PxD4Uq6ayeqNKL55d38_mrp74xHj0M_tUz_WAxHWiflCOMmD5oX7YAqB6mNlHX3BvJ6fXYE27Eo_9k34HiVML0BDuIHhN95iTnmzuhiuVLQZH5ymeUhxhgzLMwVsW_h7gqutgZGSBYnTQCoyUMeF3OH04aZ8SwWdi3QaO7SkbTcGogZ0v8_M4zfPn_x1t_0z6_73fYss7u8rQP2PgoUGrAi7C4XP0qMy_H4n0hV9MT71A2Ct9XbZe1ZhtdQFy5XRbjRIwVqkv80JltI17V2Yhh4DxYzoOjUuOUjWx6nmCjMUHC6CJFqZ3RVZmxYXXsdsU9UccvUPxNFlXPrlNm0xdpFnTfAVRsY2opU32NYF0bGOpVAuPZgmzMc8Wk5KkSWb1hymsiBNGcSFcdbLqPlIHibsfxslYGY2bm7_AB_6lQgHgGMopJEZ6SB_m2Pgf7l27P9h6DXUafosUl-L0f"
+      "url": "https://sistemastr.tropicalmoonmedia.com:443/auth/JGMzxPjswnPbEpJVZ70zWeL-7laFW0zlvfbiuu28hbJzqZtanPuiTK0-piwdKys_whbah3l7BA6Vv5-5u2hyVd0rUt7z8ThzotlUdk0d_EPA6RykYxoZzO-Dx2wyfnMyf5qSV_WmHXlNutOQc601YuwHF7nuWvGHsm9R8hcLTMAd_jMi-KZunJl8-mPfF4BOG00G8AQQPVm5NJtw8FFGZuzm_35Qt05nUWJBmKClTL5XILgbLJ-Fkl1ECfHmhav7Vm8VsCrAcmYp5qLpM7lFP-ufB1PMkdvSSpJmmoFjCNJs1g-k73fLJom7dPgXgvUdLGW4iH6lnAslMT2C6K-3yIfrznPceG1G3go_MG7LRx5inJ6Egdf--C04BVsXOHvPMF0copKiqbE3L6tbtl2tcCWnNaLnPtfMQMijyOzHNo4SbVC5kDfNdVqvE0Yl1JZVQVEIcD1A5ZMctznLP_0PD9f1RO5eAjJakC8gndJS5eN2NaDe3kkbMDteU24dYOVF7JPYQf7Egl5Y9S7WXtIvQZNUeQjUgeiRGNAy6G0fd7gXeIIpIq-SmvNiZSybvnMn7d0ir_HX6wg3JrqQGKYcz9YW76IEp8-AJ-qNLLg0BSk"
     },
     {
       "id": "Planet1009FM.pa",
@@ -4382,7 +4371,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://jireh-6-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/rpptv/rpptv.smil/playlist.m3u8?dpssid=071735d07206e01946a6bea9&sid=a97ed0f126417fc742d468be&ndvc=1"
+      "url": "https://jireh-9-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/rpptv/rpptv.smil/playlist.m3u8?dpssid=b6dc74179ba570afad7e155c&sid=ed56101590d77ae06008ba70&ndvc=1"
     },
     {
       "id": "RSelvaTV.pe",
@@ -4440,17 +4429,6 @@
       "url": "https://cloudvideo.servers10.com:8081/8154/index.m3u8"
     },
     {
-      "id": "RadioClasicaTV.bo",
-      "name": "Radio Clasica TV",
-      "group": "Descubiertos",
-      "country": "BO",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8"
-    },
-    {
       "id": "RadioColmenar925FM.py",
       "name": "Radio Colmenar 92.5 FM",
       "group": "Descubiertos",
@@ -4460,17 +4438,6 @@
       "uptime": 1.0,
       "stable": true,
       "url": "https://tvdatta.com:3041/live/colmenarlive.m3u8"
-    },
-    {
-      "id": "RadioConexionWebTV.ar",
-      "name": "Radio Conexion Web TV",
-      "group": "Descubiertos",
-      "country": "AR",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8"
     },
     {
       "id": "RadioCuencaEstereo.ec",
@@ -4536,7 +4503,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://us-b4-p-e-qg12.cdn.mdstrm.com/live-stream-gdai/58d191f07290fbb058025843/linear/hls/pa/event/RRmIwzY8SeypJ5-icasjpw/stream/1339237d-2755-4205-b264-b1d6b324980a:ATL/master.m3u8?aid=589b127df30bc52f54100dcb&adInsertionGoogleStreamId=1339237d-2755-4205-b264-b1d6b324980a%3AATL&pid=jIAMnH88As6mclT0PJZzPyeYScllePAB&sid=xFsAi4QKpbpgO5eBHt5M7PeZg9Ne3H9P&uid=OuMO2pzSyk7mrANGKZ9BYvazOITSNd6I&es=us-b4-p-e-qg12.cdn.mdstrm.com&ote=1798810950515&ot=IRW5mPtYlKFPT2LP0l0ntw&proto=https&pz=us&access_token=2dkp1KP8nGeKSEYhEKwiWgcyz52eut7ZWqrnqc24gKrbSp01L58iEZebWJl1Fa8nhglAHLOyUxR"
+      "url": "https://us-b4-p-e-ja16.cdn.mdstrm.com/live-stream-gdai/58d191f07290fbb058025843/linear/hls/pa/event/RRmIwzY8SeypJ5-icasjpw/stream/8ffa0ef4-5ccf-4ed8-a897-aa7310b226d4:TUL/master.m3u8?aid=589b127df30bc52f54100dcb&adInsertionGoogleStreamId=8ffa0ef4-5ccf-4ed8-a897-aa7310b226d4%3ATUL&pid=ZEDELtjHQbcsyePC7PDFOF6fcVubtLkt&sid=TbZXyf11Hx2k1a1LITgXgMAhM2gmbE71&uid=nLEX4XNfDQsy0maDD8JCq3IfCdiwD1Di&es=us-b4-p-e-ja16.cdn.mdstrm.com&ote=1798899271823&ot=3QHwqXJS7-Dp_x6rE47csQ&proto=https&pz=us&access_token=9kUsnfGhejFwTpNbjYnpZB3jOzrRQky8uciWOhmy5y4IszxWLbW13EbDKAmx8K5lW7CsOF9eXh7"
     },
     {
       "id": "RadioMaster.pe",
@@ -4592,17 +4559,6 @@
       "uptime": 1.0,
       "stable": true,
       "url": "https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8"
-    },
-    {
-      "id": "RadioRumbaTV.pe",
-      "name": "Radio Rumba TV",
-      "group": "Descubiertos",
-      "country": "PE",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8"
     },
     {
       "id": "RadioSanCristobal887FM.py",
@@ -4734,18 +4690,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/e87a72d3-fef9-4588-8363-c6cc97a39681:MRN2/master.m3u8"
-    },
-    {
-      "id": "SOYPlanchaTV.cr",
-      "name": "SOY Plancha TV",
-      "group": "Descubiertos",
-      "country": "CR",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8"
+      "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/42d7518d-9f0c-430f-8bea-dc631bb54ebb:ATL/master.m3u8"
     },
     {
       "id": "STZTV.br",
@@ -4946,17 +4891,6 @@
       "url": "https://streaming.onnethn.com/TUDN_HD/playlist.m3u8"
     },
     {
-      "id": "TVBrusque.br",
-      "name": "TV Brusque",
-      "group": "Descubiertos",
-      "country": "BR",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
-    },
-    {
       "id": "TVPeruNoticias.pe",
       "name": "TV Peru Noticias",
       "group": "Descubiertos",
@@ -4999,17 +4933,6 @@
       "uptime": 1.0,
       "stable": true,
       "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
-    },
-    {
-      "id": "TVN24.do",
-      "name": "TVN24",
-      "group": "Descubiertos",
-      "country": "DO",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://edge.essastream.com/vozzmedia/index.m3u8"
     },
     {
       "id": "TVUNO.pe",
@@ -5064,7 +4987,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "http://45.185.15.154:9080/cloud/stream/20a0b5581169400c9d2780e097a36510/64/index.m3u8"
+      "url": "http://45.185.15.154:9080/cloud/stream/30106fe610614e17bfad42021786a41c/64/index.m3u8"
     },
     {
       "id": "TelecineFun.br",
@@ -5075,7 +4998,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "http://45.185.15.154:9080/cloud/stream/b58231c99a504219aa7b463c6e91320a/63/index.m3u8"
+      "url": "http://45.185.15.154:9080/cloud/stream/5351a2ef9550401db33989d54320f7c9/63/index.m3u8"
     },
     {
       "id": "TelecinePremium.br",
@@ -5086,7 +5009,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "http://45.185.15.154:9080/cloud/stream/cfd4e1efe1114f02ba8215eeaffb5d89/28/index.m3u8"
+      "url": "http://45.185.15.154:9080/cloud/stream/12f2af3076de40ab80fe1ffaa80cd843/28/index.m3u8"
     },
     {
       "id": "TelecineTouch.br",
@@ -5097,7 +5020,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "http://45.185.15.154:9080/cloud/stream/7a35fc2d50b849ddb9156746c9541c27/29/index.m3u8"
+      "url": "http://45.185.15.154:9080/cloud/stream/0d69d44d29574f769746f495c9b34136/29/index.m3u8"
     },
     {
       "id": "TelenewsTV.do",
@@ -5185,7 +5108,7 @@
       "attempts": 2,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/63dac32bda711800088a2ba3/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJiMzJkN2EwNi0wNTE0LTExZjItOWY1ZC02YTRiYTAxZWMxNmYiLCJjbGllbnRJUCI6IjE3Ny4xOTIuMjU1LjM4IiwiY2l0eSI6IlJpbyBEZSBKYW5laXJvIiwicG9zdGFsQ29kZSI6IjIxNTQ1LTI3MCIsImNvdW50cnkiOiJCUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiQlIiLCJkZXZpY2VMYXQiOi0yMi44NDAwMDAxNTI1ODc4OSwiZGV2aWNlTG9uIjotNDMuMzQwMDAwMTUyNTg3ODksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiJlNzUwNmNjZS00ODIxLTRkYTMtOWEzYy0zZDIzNzU5N2FhNGEiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9TYW9fUGF1bG8iLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sInNlc3Npb25TdGFydFRpbWUiOjE3OTg3MTk2ODY1NDksImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpCUjpaVGMxTURaalkyVXRORGd5TVMwMFpHRXpMVGxoTTJNdE0yUXlNemMxT1RkaFlUUmgiLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzk4ODA2MDg3LCJpYXQiOjE3OTg3MTk2ODcsImp0aSI6IjBhMGJhYWI5LWY3NzYtNDVmYS1iYjdkLTVhYjk5NWQ0MzEwMCJ9.cbt71Pd8-08pM__tb91j_hVPGO67eZJr6rgLDfTFRmg&includeExtendedEvents=true"
+      "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/63dac32bda711800088a2ba3/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjEyM2YzNzMxLTExMGMtNGViYS05Y2I0LTFhZTY0NWExNTAxZiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiIyZDBiM2E1OS0wNWNkLTExZjItYWQxOC1hZWY2OWVlMDQxODgiLCJjbGllbnRJUCI6IjE3Ny4xOTIuMjU1LjM4IiwiY2l0eSI6IlJpbyBEZSBKYW5laXJvIiwicG9zdGFsQ29kZSI6IjIxNTQ1LTI3MCIsImNvdW50cnkiOiJCUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiQlIiLCJkZXZpY2VMYXQiOi0yMi44NDAwMDAxNTI1ODc4OSwiZGV2aWNlTG9uIjotNDMuMzQwMDAwMTUyNTg3ODksInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiI5NDViZjk5ZS1mMjdhLTQwOTEtYWI3Ny1lOGNjYTlkNTdmOTMiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9TYW9fUGF1bG8iLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiOTQ1YmY5OWUtZjI3YS00MDkxLWFiNzctZThjY2E5ZDU3ZjkzIiwiZndWY0lEMkNvcHBhIjoiOTQ1YmY5OWUtZjI3YS00MDkxLWFiNzctZThjY2E5ZDU3ZjkzIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiI5NDViZjk5ZS1mMjdhLTQwOTEtYWI3Ny1lOGNjYTlkNTdmOTMiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDE2LDEwMDIwLDEwMDIzLDEwMDAwLDEwMDA5LDEwMDE0LDEwMDE1LDEwMDIxLDEwMDIyLDEwMDEzIn19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4Nzk4OTE4NDA1LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6QlI6T1RRMVltWTVPV1V0WmpJM1lTMDBNRGt4TFdGaU56Y3RaVGhqWTJFNVpEVTNaamt6IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODg4NTMxOCwiaWF0IjoxNzk4Nzk4OTE4LCJqdGkiOiJlOTA2N2VlNC1mZDRjLTRmYzktYTM1NS05ZmE5ZmU3YmIxODMifQ.bFEK_778Qd5s4BE-gd1LrwkFkNcTKbOsq6LN7YihvKE&includeExtendedEvents=true"
     },
     {
       "id": "TimesBrasil.br",
@@ -5240,7 +5163,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://sistemastr.tropicalmoonmedia.com:443/auth/--AI0rAO8qy2cy3W4WDFHrFJLGCnYK73dRPJMfMPKP-4CE9AydLWUCy_oBvQpwxD25-SsllXA10cXIWwnLFS4izjD4d5jcQ5QxBB861unbsYD-zEDKSTPGoFOh8JdavZ4__DF5ZK2ERm7cLFJijrmeanFcpkh_99aQdo1tbUFhJmyvI-UNFUzCSR3yO_q4KhsBLsAEzHAAEO0LDlO4VT-nPwh2AmRvT2RpO8XRqvxL_j6rHL1BFFeLvxpGIQINqLPuKwcLgix_I3k3R93DC6in8AlySye9MXlX0vnORTinGtDj1uj6ED-6FKPQ_nOFAeFAR4RAYZaeL1dD8GTCzZGAO55f0_6MqKb7ZETmWN5LqYSGZiUMZRoOEac-EfvYaNYnLBWDcAGApqnuFPzckh4CR8FWJRCBvs7LA2DJbeSnZCVZisTf9XPgcnzGEFWJ8ZyC-KVLhOHGcntu7B2p46I9LsTmrAJ41RBA2qDCSs4XzIAG1_6jIGIjk07hv6d_jN-gwRyUufKsS6Jp2wlel7SWFSjg7nVTNygt3lRFuh_WX1plBrtOcs7rsb6euzdiFyfDXnjAoGPER2Bk1ZzBoeU2_CXXtbrGeaa9MW26WWJLpATh0QzI2VsvDl-yxG4RvQ"
+      "url": "https://sistemastr.tropicalmoonmedia.com:443/auth/--AI0rAO8qy2cy3W4WDFHrFJLGCnYK73dRPJMfMPKP-4CE9AydLWUCy_oBvQpwxD25-SsllXA10cXIWwnLFS4izjD4d5jcQ5QxBB861unbswURpqF-24UVoHGFUTKMIJhB2y19IoBNplICAahPEdZ3l-2SKmLg97J3vfS0F0W6YCO8P0s-o9uSxWrq54JI5on8ajmKR8ql9ZSGyxOcNcEEyK5HLXDDKvvfER86lAjCsVSvCjbgZySYyl3qvy8eEVmYJuIVX0MN-cWusa62OR0nVh1JP5kLxTRTPyetJQy6hpdMjyueG8kY1G1jQLLRsTfQYWSdg9q46TifdhQtCoXhscTY5WWqAMvgoSZCuelbql3HIhmy7tX3KsYrGmi8lysI20PK9usIwznqaxvo8_bFErQrsXz-bAWdU8Y0_ZY8K60ObWxNbkyBu41EoTatEC6wMaULj5l9QGVnitKfGjPC_jcLoz7-2TUoTFXiGw0bhJLelzdPJHkLlgUmH8BOIhS_bD3IQXNQeX0tQbr0BCdhUhPOCCy9rWAcNe6cM6faQoNfaA5PoTDzBdz-zAZGuwLJ1cbg88Cnoa5WI-iKqGjLmKz93sD5vMkedDtWVWs3nENh-BgkMJ5I06RX0R6gJj"
     },
     {
       "id": "TropiQ997FM.pa",
@@ -5262,7 +5185,18 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "https://sistemastr.tropicalmoonmedia.com:443/auth/gIUYIYcBCeoKL4OXltm2A07rwLNuH79N3n73YAVTEqQ8R4w5THAIgIf6wkn3o6tjl3-lSxoF61JXsGG6dk__kdj83Qjm_eHa56SkYkOwK72OacUEpGIioKpecqxxZjiJ0tZ1MacXjCSRrtpJ9O_j224shAJRTtgetpubhutSJWzwcM5IYH0ByGb2Y6goy3Aw4L_Lcd64YOEwNxCPr2gFjdhSlZmb3yY_-7TNgrPckruq8rfy34Sq8-2p6XQpbeZIKqgsOZVe7AFcjlLPjXSTCbB1h8W7-TKLaPfBC7QBSrrQAcUuPGtILHqfYdLgfdkK4ar9MMpWYOyN5VlzhaR3URn8jTpCwGG2jj3YNRrtPisKHJnazSV4mWPDLT77Dt_qiUV0tPCrsdI50QK29WBmNTFMMiSNrLWz3uRIRqeEHF8vj_rzjarqvefAxJB7MNYlg2FWNYhOD52v4WVNzfM5_mMGVWVTAiXuc8nbsvbGuAUVtmIgg1YFVkKYFJXXhXONIdIVJ9bErhi1ILOs6bJXVamaElhAiQdaePPxGHTlII9nHWXjyAtg7vneobag0IbBmp_hPXUHBx1Po1cbSm8lu9H9pO_XKFRJOoCQiRP7pghv8wrFo89xOu3gqZirDFcg"
+      "url": "https://sistemastr.tropicalmoonmedia.com:443/auth/gIUYIYcBCeoKL4OXltm2A07rwLNuH79N3n73YAVTEqQ8R4w5THAIgIf6wkn3o6tjl3-lSxoF61JXsGG6dk__kdj83Qjm_eHa56SkYkOwK73svhtmKqwDZzv37M2ND0z88n-Rp50_hISdUDoGgwCe6E3bxLM340RZCX5K7pBzhg68uXgQRRPyTQaW17hcCARGWAp5XIAgEhxnaEMqq1aJYvaAD888k0fSGrjO1dbHEau3HDg2el5HQNNB9OWNuK3PSJuvnKQPPjdMFd8FX0c4gsBAm9xiLotFElfh_a4fjbxXOgv1sSjRtyafRwDPIl3kTB0cF__-DsCbqziqAvn1QiJsU2VhZqTNd1dakJkkMCseE2JL2f-uB4FId3GvamjaIZ66frLc_II4j42HWRivdb7l7Lxm6J7J-u3puSzY9p6C7nJZHMEYGJ5VMIgwW9psn84jEBG2OdiupI5MVwIs6l-_nc8qJnBWWwd_5aYBHuIuVeVFnTZsQd5qhjXxcFJnkQm3SS2Dx49L58rN33_c6oiUnVOqb7SxdcU4rxl3A2ADcThIKxtnb_49HNwVMTW1RbmcVzp3an0YghVnVE43taJYQ4U4adCqGyVaxFjIDgE"
+    },
+    {
+      "id": "Tropicalia939FM.py",
+      "name": "Tropicalia 93.9 FM",
+      "group": "Descubiertos",
+      "country": "PY",
+      "status": "ok",
+      "attempts": 1,
+      "uptime": 1.0,
+      "stable": true,
+      "url": "http://45.184.109.11:80/auth/dFUmp5UaAC8SitilOo-KWn5j_1neeHH5vwnlyll09Nzid1tHG8sfvgaP01opo9Wb1v1u9aGNmaDJ5a_mCwklguTlApKgHhUsNTv_3QvoHQLtKPwIZy1WApJioBH8Wu35AHagsA5Df43lwhF0NAyMmhRljm0P0wHvrxnFnEd9Gn_IaHF2-LQZA9RRf3TsuB97z7MxZmrZtpZROLjNNoC-iGIq3AL9aK2k5V4bra8zuQNLh3gxTOR5_DT3TiJDLLPUxngY5m7yvGRYti84IgW4idSELmMmQ2bFLQlZo2sfAVNU13h_lNDPU0xZXJMqGyhSiVHjG3jUUTddHzT0j55TF-KUwgaphTZqNOlFOV8NJLSvLh-NWHXFBVcde4tAod84jWMkLepSPGhefyw3r7VFkYSZLPIMWwB8Qq9BwFZquASft1mkPb8S1DtekohuZXFcIOjKstgeqHmcXrlnguIa586RQHQPSyToWG85ZPmd37SMQvTmQW5TQfkG9H8OwsCrR6sHhfocVWVG5Q6Yop3Y_nDHpiyL8EGQjfuawztO-BJWKJJFwbBFzIIGmkM7HESCAzc287aC3YTl5nu4EnaNxYKSO8JVkBxjiRDv_fOdOq01gr5DqUi0s4pwQSiV-Y1r"
     },
     {
       "id": "TurboMixRadioTV.pe",
@@ -5339,18 +5273,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "http://45.184.109.11:80/auth/Sz9VVIAYjYLBGGnSLlmR8lfhImn-1_1pH5VYDSXAnEvk5yxpgF0PNebDw0Jur7-3SuIIbPeCMYJobcNLQvYfgRGwsZkEfyRVL6I1_yqO5pGJf_avHEjKtvcAQqQyH_TXPYZTCxy4hMM98DK_yWTjo0z4Ng9HQVSrNasVI1p5z9VoeJa-FSyKX4bMf83iqs-eumsQi31JAhAHhbe4BJ-ZCHvVcNUBcFkGXKmHQRraTrsxBp-5TknmOLDyj2uHjJEIigqQ9EnBpqfIIEfNk-4PwgvrorsJ6jTyYC0eKFmN5EL9rfZivw0i3_HFEs1XadbdGzJReuX1NKHTKceLyDwFs8MkSBaqu0ffgzt8jPxtNFwoYW110N-sE3ppQQ5hKoDXNksEFpv3fjARSRypWxEn9NCbt9n31HspgFefLXWIXdDtj6fQcn07f3yesWMudUjDxS73w_Nz-P74Gxk5dSeJK8UU1_fku2zIudc2ptAu5XYt1F5c--bH4Oesk2llFeFGdiaPCu9B_rC6THhFVmE3ExVtD_VC6AcIgDaVXrGzYLHn6O5icv4Em_2xbR1Lpxvg30HZNHpVBSCYllf09IMG07X_yF5LWoCgPw1YpTREEOxZU1F0qIRBlm4yfZWrrAiS"
-    },
-    {
-      "id": "Unifranz.bo",
-      "name": "Unifranz",
-      "group": "Descubiertos",
-      "country": "BO",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://edge.enhdtv.com/8192/index.m3u8"
+      "url": "http://45.184.109.11:80/auth/Sz9VVIAYjYLBGGnSLlmR8lfhImn-1_1pH5VYDSXAnEvk5yxpgF0PNebDw0Jur7-3SuIIbPeCMYJobcNLQvYfgRGwsZkEfyRVL6I1_yqO5pFeuh4aVGIWdgOTnMfAfKYVuLLp_PGUvgfQzi2Jv11HoYHgtOzh1TnpEjpUJsU33MiVbKlgC4ozzSlO6Nbqlt95KOMUmA6Fihs5pOsig6LynJ-Q7gjpivtx2uXxb-Kwo6vKhzKqvTxsOvZEH9QUG_rxR5QOPkKAKiy3ZE6xh8QsVHg2u0OY4nblWUMyxxDiiEfEMaBbwVejwdst-layaK0tJM23eN1y_m0XuQqjCANKYhvSYhBBveshBRwEpFc6UAfFo5EoVariErq08posFgzxSAT8tFD05tOp-xHW2cRUUdr8YriwOSTooSQe8JTRYrWF2YDe2ADjaj5NtK64E7vf1G_zF-fnm30XcVDVIJVb0um8oZ9s_BDST50JNeHS4Q770xKCOnuhUsoiXcIMgFVfhcM3_VnBDfc3MkgJ55CuyKSON0mOvi5yBQSSOZGeIZ2vHbC4c_wqK8vkqTMOTzPfA_EPhAqPNi1KgfSeSStR-UQUwlk11Pfjrft9VKkEX99y_0YEyK33HMTzDgVyt4iB"
     },
     {
       "id": "UrbanoTV.cr",
@@ -5417,28 +5340,6 @@
       "uptime": 1.0,
       "stable": true,
       "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
-    },
-    {
-      "id": "VideoTourChannel.cr",
-      "name": "Video Tour Channel",
-      "group": "Descubiertos",
-      "country": "CR",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8"
-    },
-    {
-      "id": "VintageMusic.cr",
-      "name": "Vintage Music",
-      "group": "Descubiertos",
-      "country": "CR",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8"
     },
     {
       "id": "VisionTelevision.mx",
@@ -5518,17 +5419,6 @@
       "url": "https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8"
     },
     {
-      "id": "XtremaCartoons.ar",
-      "name": "Xtrema Cartoons",
-      "group": "Descubiertos",
-      "country": "AR",
-      "status": "ok",
-      "attempts": 1,
-      "uptime": 1.0,
-      "stable": true,
-      "url": "https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8"
-    },
-    {
       "id": "XtremaCineClasico.ar",
       "name": "Xtrema Cine Clasico",
       "group": "Descubiertos",
@@ -5590,7 +5480,7 @@
       "country": "US",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.9,
+      "uptime": 0.9090909090909091,
       "stable": true,
       "url": "http://181.224.200.5:2277/play/a0bj/index.m3u8"
     },
@@ -5735,7 +5625,7 @@
       "attempts": 1,
       "uptime": 1.0,
       "stable": true,
-      "url": "http://45.184.109.11:80/auth/w-1_RAWwjCF_LdQtYWBaTL28oLruxgUFEf_tkBC-JpZZa4xbmwszH-fJo7BLbTzvoPHrDIiqL16mEbJ7CqrgBQLPqKGPiZ67DJ37Z1KQDPbtCAkhCID5Db4vRoUni_xCRySAIoUk5ZyfwZN-Kn35kF8BP0Y10pQNiwSk7OjrhVk5GeYN76iOkmAcQQJoGbbYEewn2muDowczhaPwqovno3abxFWuXnbnDP18WvZv_5689rh2if_h4i9dGk7GISPHtwdJV_S0sqDW0VbeevUNkOsAzT3YCeKw6qwja0pTzh5xTlx0OK31LxA9VlmEf7p8j2PUqOF1OzxVrAVjMHvX1cAZrlY4GKRgXbB800TEdabBQBVtxIGdBWiO8NVrJE76oFxUxiiTkP4-ie3lwoQ9_WsZkUITh8z6KyG6ZWwI2tokbqe2FZiTLLah5fZa50l5fGXVMecCJAQeapwx8fQEyg8MsH0V93KM9PvCpRWjjCOomBJn-Fjks4aPsyFu_6jh6pTYk5oB7Ja-nt4elCexxB8wTCdIcMJkqhVr2v5PnlbG68lB1A0W4bYNDx1j-Yvi5_Psoy4EhDrMrKJIx8CopSW0S-IOTVaCAhOEQef0RS1PmShIjI1noUXjGTCdDX4Y"
+      "url": "http://45.184.109.11:80/auth/w-1_RAWwjCF_LdQtYWBaTL28oLruxgUFEf_tkBC-JpZZa4xbmwszH-fJo7BLbTzvoPHrDIiqL16mEbJ7CqrgBQLPqKGPiZ67DJ37Z1KQDPYF0iPc2BSVspVPew8zBMXYvmG5Ze1Q_iwxSluymi5CuscvBpIzPfcU_yzMfvJwA8GNHhLS9R6FrF-n2ZJAFVUoxYxEuUbJlvy7sIk20XI0PMXTyAzTQ_ZxQFHArUpCw-UNqptMekLV733RHTVkxFkrzDDrmrFGTPuo5lbQXofi4cXp1zePRM4yQoJvbCDsGq8Ah4ZMsFd1eNQTen4s6Ss7vQNZywEdD8tKbATUUTRdUAcF3uysrG8oXQUH3qPvDtAWKxgqhGvqFF0u2Ro_mn3PI3s248YNb7nUiVu0ShXZeeFVgKs0aT7Q0g0VtDCKUIhWPcVyhNk-SQPTzACS9jypiErSgXV25WapB8cffM-qYJyRnZj3oEvh8pjCuc_u2zBIw7i3Nz2nWKqqjAjfPZT_qWKmqRmR15MJV_Mio_UZTnA5OAU5NZOmXbIKsVTRxZyxUx4rrGrnPsQYaHiUGkcztPqOibx4McgZIL7yk0VNp8xItBSjH_PI3VBhp2Lq5izUIlHqQWdrQUvSntsqIFNk"
     },
     {
       "id": "MTVLatinAmerica.us",
@@ -5887,7 +5777,7 @@
       "country": "US",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.6,
+      "uptime": 0.6363636363636364,
       "stable": false,
       "url": "http://15.204.246.24:8080/HBOPOPHD/index.m3u8"
     },
@@ -5909,7 +5799,7 @@
       "country": "US",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.7,
+      "uptime": 0.7272727272727273,
       "stable": false,
       "url": "http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8"
     },
@@ -5920,7 +5810,7 @@
       "country": "US",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.7,
+      "uptime": 0.7272727272727273,
       "stable": false,
       "url": "http://15.204.246.24:8080/HBOPlusHD/index.m3u8"
     },
@@ -6118,7 +6008,7 @@
       "country": "US",
       "status": "ok",
       "attempts": 1,
-      "uptime": 0.5,
+      "uptime": 0.5454545454545454,
       "stable": false,
       "url": "https://streaming.onnethn.com/TNT_SERIES/index.m3u8"
     }
